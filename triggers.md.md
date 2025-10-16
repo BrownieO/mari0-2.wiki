@@ -1,1 +1,0 @@
-Triggers are the communication layer used between actors, components, systems and Löve.
