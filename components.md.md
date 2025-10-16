@@ -1,4 +1,4 @@
-Components are modules that contain methods with logic for the actors.
+A component is a module containing methods with logic for the actors.
 
 ## Structure
 ```lua
