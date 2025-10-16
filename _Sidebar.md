@@ -6,5 +6,5 @@
   * Movement
     * [truffleShuffle](./components.md/movement/truffleShuffle.md)
   * Misc
-    * [palettable](./components.md/misc/palettable.md)
+    * [palettable](./components.md/palettable.md)
 * [Developer Features](./developer-features.md)
