@@ -1,4 +1,4 @@
-The palettable component has a table with the palette of the actor's sprite. Currently, it isn't read by anything.
+The palettable component has a table with the palette of the actor's sprite. Currently, the palettes aren't read by anything.
 
 ## Structure
 ```lua
