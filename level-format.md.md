@@ -5,10 +5,10 @@ The level format is similar to the old one, but with the changes and new feature
 You can load multiple tilesets. Also, you can assign a custom ID to each tile on a per-level basis.
 
 ## Layers
-There can be multiple tile arrays on a single level, but their offset feature is buggy.
+There can be multiple tile arrays on a single level. Be wary that their offset feature is currently broken.
 
 ## Entities
-Entities go on a separate table. It contains the filename of each actor and its tile coordinate in rational numbers.
+Entities go on a separate table. It contains the filename of each actor and its tile coordinates in rational numbers.
 
 ## backgroundColor 
 A sRGB 0-255 tristimulus array.
