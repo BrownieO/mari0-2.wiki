@@ -1,6 +1,6 @@
 * [Home](./)
 * [Level Format](./level-format.md)
-* [Triggers](./triggers.md)
+* [Events](./events.md)
 * [Actors](./actors.md)
 * [Components](./components.md)
   * Movement
