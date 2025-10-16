@@ -1,7 +1,5 @@
 The `palettable` component enables sprite recolors.
 
-It requires a table with the palette of the actor's sprite. It also admits the `defaultPalette` argument which recolors the sprite to the desired default.
-
 The actual recolor is performed with the shader of the `paletteShader` library. 
 
 Currently, the Invincibility Star state uses this feature by changing the `self.actor.palette` property.
@@ -16,3 +14,11 @@ Currently, the Invincibility Star state uses this feature by changing the `self.
     }
 },
 ```
+
+## Properties
+
+### imgPalette
+The palette of the actor's image.
+
+## defaultPalette
+Instantly recolors the sprite to the desired default.
