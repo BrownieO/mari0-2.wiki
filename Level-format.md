@@ -7,7 +7,7 @@ You can load multiple tilesets. Also, you can assign a custom ID to each tile on
 There can be multiple tile arrays on a single level, but their offset feature is buggy.
 
 ## Entities
-Entities go on a separate table. It contains the filename of each actor and its float tile coordinate.
+Entities go on a separate table. It contains the filename of each actor and its tile coordinate in rational numbers.
 
 ## backgroundColor 
 A sRGB 0-255 tristimulus array.
