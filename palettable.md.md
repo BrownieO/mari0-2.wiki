@@ -1,8 +1,8 @@
-The palettable component requires a table with the palette of the actor's sprite.
+The `palettable` component requires a table with the palette of the actor's sprite.
 
 It also admits the `defaultPalette` argument which recolors the sprite to the desired default.
 
-Recolors are performed with the shader of the `paletteShader` library. 
+The recolors are performed with the shader of the `paletteShader` library. 
 
 Currently, the Invincibility Star state uses this feature by changing the `self.actor.palette` property.
 
