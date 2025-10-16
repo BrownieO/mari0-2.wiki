@@ -7,3 +7,4 @@
     * [truffleShuffle](./components/movement/truffleShuffle.md)
   * Misc
     * [palettable](./components/misc/palettable)
+* [Developer Features](./developer-features.md)
