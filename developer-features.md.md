@@ -1,4 +1,5 @@
 The `environment.lua` file enables the bulk of debug features. You should have your personal file by duplicating and renaming the `environment.template.lua` from root.
+
 The lovebird debugger and the JProf profiler are supported, and are be enabled in the `environment.lua` file.
 
 There are also 3 debug keybinds:
