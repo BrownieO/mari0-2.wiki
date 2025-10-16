@@ -4,7 +4,7 @@
 * [Actors](./actors.md)
 * [Components](./components.md)
   * Movement
-    * [truffleShuffle](./components.md/movement/truffleShuffle.md)
+    * [truffleShuffle](./truffleShuffle.md)
   * Misc
     * [palettable](./palettable.md)
 * [Developer Features](./developer-features.md)
