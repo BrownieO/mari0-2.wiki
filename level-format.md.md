@@ -1,5 +1,5 @@
 # Level format
-The level format is similar to the old one, but with the changes and new features noted below.
+The level format is composed entirely of plain Lua arrays with coordinates and properties. It's improved over the prequel's.
 
 ## Tilemaps
 You can load multiple tilesets. Also, you can assign a custom ID to each tile on a per-level basis.
