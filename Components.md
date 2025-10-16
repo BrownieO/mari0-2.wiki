@@ -1,4 +1,3 @@
-# Components
 Components are modules that contain logic functions for the actors.
 
 ## Structure
