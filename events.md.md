@@ -2,7 +2,7 @@ Events are the communication method used between components, systems and Löve.
 
 See, performing actions directly on other objects is bad practice in systemic programming.
 
-Instead, an object sends a message and the receiving object acts.
+Instead, an object only sends a message and the receiving object acts by itself.
 
 ## Triggering events
 ```lua
