@@ -18,7 +18,12 @@ Currently, the Invincibility Star state uses this feature by changing the `self.
 ## Properties
 
 ### imgPalette
+- Required
+- Type: `palette (sRGB 0-255)`
+
 The palette of the actor's image.
 
-## defaultPalette
+### defaultPalette
+- Type: `palette (sRGB 0-255)`
+
 Instantly recolors the sprite to the desired default.
