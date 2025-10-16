@@ -4,12 +4,19 @@ The actual recolor is performed with the shader of the `paletteShader` library.
 
 Currently, the Invincibility Star state uses this feature by changing the `self.actor.palette` property.
 
+In the future, the `settingsLoader.lua` module will change the colors of each player.
+
 ## Structure
 ```lua
 ["misc.palettable"] = {
     imgPalette = {
-        {252, 188, 176},
+        {252, 188, 176}, -- mario
         {252, 152,  56},
+        {  0,   0,   0}
+    },
+    defaultPalette = { -- green mario
+        {252, 188, 176},
+        {92, 228,  48},
         {  0,   0,   0}
     }
 },
