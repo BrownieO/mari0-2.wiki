@@ -3,7 +3,7 @@
 The level format is similar to the old one, but with the new features noted below.
 
 ## Tilemaps
-You can load multiple tilesets. Also, you can assign a custom ID to each tile per-level.
+You can load multiple tilesets. Also, you can assign a custom ID to each tile on a per-level basis.
 
 ## Layers
 There can be multiple tile arrays on a single level, but their offset feature is buggy.
@@ -11,4 +11,32 @@ There can be multiple tile arrays on a single level, but their offset feature is
 ## Entities
 Entities go on a separate table. It contains the filename of each actor and its float tile coordinate.
 
+## backgroundColor 
+A sRGB 0-255 tristimulus array.
 
+## Full structure
+```lua
+return {
+    -- The tilesets
+    tileMaps = {"tilemap1", "tilemap2"},
+    
+    -- Lookup table mapping level tile IDs to tilemap tiles
+    lookups = {{tileMapIndex, tileID}, ...},
+    
+    layers = {{
+        x = 0, y = 0,           -- Layer offset
+        map = {                 -- Tile grid
+            {tileID, tileID, ...},  -- Column 1
+            {tileID, tileID, ...},  -- Column 2
+            ...
+        }
+    }},
+    
+    entities = {
+        {type = "entityType", x = tileX, y = tileY},
+        ...
+    },
+    
+    backgroundColor = {r, g, b},  -- RGB values 0-255
+}
+```
