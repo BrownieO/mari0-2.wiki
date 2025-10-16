@@ -1,5 +1,5 @@
-* [Home](/)
-* [Level Format](/level-format.md)
+* [Home](./)
+* [Level Format](./level-format.md)
 * [Triggers](/triggers.md)
 * [Actors](/actors.md)
 * [Components](/components.md)
