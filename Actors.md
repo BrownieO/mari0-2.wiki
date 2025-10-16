@@ -1,4 +1,4 @@
-Actors encompass both player characters and NPCs. Their templates contain properties and components.
+Actors include both player characters and NPCs. Their templates contain properties and components.
 
 ## Template structure
 ```lua
