@@ -1,5 +1,3 @@
-# Level format
-
 The level format is similar to the old one, but with the changes and new features noted below.
 
 ## Tilemaps
