@@ -1,3 +1,4 @@
+# palettable
 The `palettable` component enables sprite recolors.
 
 The actual recolor is performed with the shader of the `paletteShader` library. 
