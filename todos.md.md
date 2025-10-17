@@ -1,20 +1,20 @@
 # To-dos
 
 ## Editor related stuff
-- [ ] Text input GUI
-- [ ] Select GUI
 - [ ] The whole mappack structure thing
 	- [ ] "New Map"
-	- [ ] Save dialog (requires text input?)
-	- [ ] Load dialog (requires text input?)
+	- [ ] Save dialog
+	- [x] Load dialog (uses the console for now)
 - [ ] Stamp menu
 	- [ ] Click stamp to select it
-	- [ ] Save stamps (to where? requires text input)
+	- [ ] Save stamps (to where?)
 - [ ] Minimap
-- [ ] Entities (not yet)
-- [ ] Move tool (doesn't do much)
 - [ ] Restrict camera to map boundaries
-- [ ] Map options (requires text input, mappack structure)
+- [ ] Map options (requires mappack structure)
+- [ ] Move tool (doesn't do much)
+- [ ] Entities (not yet)
+- [ ] Text input GUI (not yet)
+- [ ] Select GUI
 
 ## Game related stuff
 - [x] Animated tiles (graphics only)
