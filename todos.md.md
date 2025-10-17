@@ -3,8 +3,8 @@
 ## Editor related stuff
 - [ ] The whole mappack structure thing
 	- [ ] "New Map"
-	- [ ] Save dialog
-	- [x] Load dialog (uses the console for now)
+	- [x] Save function
+	- [x] Load function
 - [ ] Stamp menu
 	- [ ] Click stamp to select it
 	- [ ] Save stamps (to where?)
