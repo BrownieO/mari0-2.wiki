@@ -1,3 +1,4 @@
+# Components
 A component is a module containing methods with logic for the actors.
 
 ## Structure
