@@ -1,4 +1,7 @@
 * [Home](./)
+* [Todos](./todos.md)
+* [Developer Features](./developer-features.md)
+
 * [Level Format](./level-format.md)
 * [Events](./events.md)
 * [Actors](./actors.md)
@@ -9,4 +12,3 @@
     * [palettable](./palettable.md)
   * smb3
     * [movement](./movement.md)
-* [Developer Features](./developer-features.md)
