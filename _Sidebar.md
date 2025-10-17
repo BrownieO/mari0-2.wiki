@@ -1,9 +1,7 @@
 * [Home](./)
 * [Todos](./todos.md)
 * [Developer Features](./developer-features.md)
-
 ---
-
 * [Level Format](./level-format.md)
 * [Events](./events.md)
 * [Actors](./actors.md)
