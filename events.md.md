@@ -1,3 +1,4 @@
+# Events
 Events are the communication method used between components, systems and Löve.
 
 Performing actions directly on other objects is bad practice in systemic programming.
