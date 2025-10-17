@@ -26,12 +26,11 @@ In the future, the `settingsLoader.lua` module will change the colors of each pl
 ## Properties
 
 ### imgPalette
-- Required
+- **Required**
 - Type: `palette (sRGB 0-255)`
 
 The palette of the actor's image.
 
 ### defaultPalette
 - Type: `palette (sRGB 0-255)`
-
-Instantly recolors the sprite to the desired default.
+Recolors the sprite to the desired initial palette.
