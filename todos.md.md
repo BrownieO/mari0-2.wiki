@@ -21,7 +21,6 @@
 - [x] Swim physics
 - [x] Power up/power down code
     - [ ] Invincibility frames
-    - [ ] Particles
     - [ ] Respawn and game over
 - [ ] Frog physics
 - [ ] Fix camera
@@ -29,3 +28,5 @@
 - [ ] Grabbing stuff (requires enemies)
 - [ ] World map (not yet)
 - [ ] Autoscroll (not yet)
+- [ ] Sound
+- [ ] Particles
