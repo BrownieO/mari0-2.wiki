@@ -1,22 +1,26 @@
 # To-dos
 
 ## Editor related stuff
+### Core
 - [ ] The whole mappack structure thing
 	- [ ] "New Map"
 	- [x] Save function
 	- [x] Load function
+        - [ ] Map options
 - [ ] Stamp menu
 	- [ ] Click stamp to select it
 	- [ ] Save stamps (to where?)
 - [x] Minimap
 - [x] Restrict camera to map boundaries
-- [x] Pan tool (doesn't do much)
-- [ ] Map options (requires mappack structure)
-- [ ] Entities (not yet)
-- [ ] Text input GUI (not yet)
+- [x] Pan tool
+
+### Content
+- [ ] Entities
+- [ ] Text input GUI
 - [ ] ~~Select GUI (wut)~~
 
 ## Game related stuff
+### Core
 - [x] Animated tiles (graphics only)
 - [x] Swim physics
 - [x] Power up/power down code
@@ -25,9 +29,11 @@
 - [ ] Frog physics
 - [ ] Fix camera
     - [ ] Vertical tracking
-- [ ] Enemies (not yet)
-- [ ] Grabbing stuff (requires enemies)
-- [ ] World map (not yet)
-- [ ] Autoscroll (not yet)
+
+### Content
+- [ ] Enemies
+    - [ ] Grabbing stuff (Check other fork)
+- [ ] World map
+- [ ] Autoscroll
 - [ ] Sound
 - [ ] Particles
