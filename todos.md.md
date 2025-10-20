@@ -3,16 +3,18 @@
 ## Editor related stuff
 ### Core
 - [ ] The whole mappack structure thing
-	- [ ] "New Map"
-	- [x] Save function
-	- [x] Load function
-        - [ ] Map options
+    - [ ] Map options
+    - [ ] "New Map"
+    - [x] Save function
+    - [x] Load function
+       
 - [ ] Stamp menu
-	- [ ] Click stamp to select it
-	- [ ] Save stamps (to where?)
-- [x] Minimap
-- [x] Restrict camera to map boundaries
-- [x] Pan tool
+    - [ ] Click stamp to select it
+    - [ ] Save stamps (to where?)
+
+* [x] Minimap
+* [x] Restrict camera to map boundaries
+* [x] Pan tool
 
 ### Content
 - [ ] Entities
