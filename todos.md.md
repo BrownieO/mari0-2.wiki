@@ -20,9 +20,9 @@
 - [x] Animated tiles (graphics only)
 - [x] Swim physics
 - [x] Power up/power down code
-- [ ] Invincibility frames
-- [ ] Particles
-- [ ] Respawn and game over
+    - [ ] Invincibility frames
+    - [ ] Particles
+    - [ ] Respawn and game over
 - [ ] Frog physics
 - [ ] Fix camera
 - [ ] Enemies (not yet)
