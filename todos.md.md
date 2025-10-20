@@ -24,6 +24,7 @@
     - [ ] Respawn and game over
 - [ ] Frog physics
 - [ ] Fix camera
+    - [ ] Vertical tracking
 - [ ] Enemies (not yet)
 - [ ] Grabbing stuff (requires enemies)
 - [ ] World map (not yet)
