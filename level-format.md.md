@@ -36,6 +36,6 @@ return {
         ...
     },
     
-    backgroundColor = {r, g, b},  -- RGB values 0-255
+    backgroundColor = {r, g, b},
 }
 ```
