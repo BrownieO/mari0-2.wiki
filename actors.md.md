@@ -13,7 +13,7 @@ return {
     centerY = 9,
     
     components = {
-        ["folder.ComponentName"] = { key = "value" },
+        ["folder.componentName"] = { key = "value" },
     }
 }
 ```
