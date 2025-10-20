@@ -8,8 +8,8 @@
 - [ ] Stamp menu
 	- [ ] Click stamp to select it
 	- [ ] Save stamps (to where?)
-- [ ] Minimap
-- [ ] Restrict camera to map boundaries
+- [x] Minimap
+- [x] Restrict camera to map boundaries
 - [ ] Map options (requires mappack structure)
 - [ ] Move tool (doesn't do much)
 - [ ] Entities (not yet)
