@@ -18,7 +18,7 @@
 
 ## Game related stuff
 - [x] Animated tiles (graphics only)
-- [ ] Swim physics
+- [x] Swim physics
 - [ ] Power up/power down code (animations and stages)
 - [ ] Frog physics
 - [ ] Fix camera
