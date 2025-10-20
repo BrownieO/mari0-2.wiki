@@ -19,7 +19,10 @@
 ## Game related stuff
 - [x] Animated tiles (graphics only)
 - [x] Swim physics
-- [ ] Power up/power down code (animations and stages)
+- [x] Power up/power down code
+- [ ] Invincibility frames
+- [ ] Particles
+- [ ] Respawn and game over
 - [ ] Frog physics
 - [ ] Fix camera
 - [ ] Enemies (not yet)
