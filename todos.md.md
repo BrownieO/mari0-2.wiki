@@ -10,8 +10,8 @@
 	- [ ] Save stamps (to where?)
 - [x] Minimap
 - [x] Restrict camera to map boundaries
+- [x] Move tool (doesn't do much)
 - [ ] Map options (requires mappack structure)
-- [ ] Move tool (doesn't do much)
 - [ ] Entities (not yet)
 - [ ] Text input GUI (not yet)
 - [ ] Select GUI
