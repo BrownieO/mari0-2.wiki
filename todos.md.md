@@ -14,7 +14,7 @@
 - [ ] Map options (requires mappack structure)
 - [ ] Entities (not yet)
 - [ ] Text input GUI (not yet)
-- [ ] Select GUI
+- [ ] ~~Select GUI (wut)~~
 
 ## Game related stuff
 - [x] Animated tiles (graphics only)
