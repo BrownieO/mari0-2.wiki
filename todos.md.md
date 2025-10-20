@@ -24,6 +24,7 @@
 - [x] Animated tiles (graphics only)
 - [x] Swim physics
 - [x] Power up/power down code
+    - [ ] Un-hardcode big to small progression
     - [ ] Invincibility frames
     - [ ] Respawn and game over
 - [ ] Frog physics
