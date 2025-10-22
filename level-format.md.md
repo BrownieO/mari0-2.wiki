@@ -5,7 +5,9 @@ The level format is composed entirely of Lua arrays with coordinates and propert
 You can load multiple tilesets. Also, you can assign a custom ID to each tile on a per-level basis.
 
 ## Layers
-There can be multiple tile arrays on a single level. Be wary that their offset feature is currently broken.
+- There can be multiple tile arrays on a single level.
+    - The offset feature is currently broken!
+- The array results in a level rotated 90° clockwise and flipped horizontally.
 
 ## Entities
 Entities go on a separate table. It contains the filename of each actor and its tile coordinates in rational numbers. I also added support for changing its properties.
