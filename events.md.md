@@ -12,7 +12,7 @@ actor:event("eventName", dt, param1, param2)
 ## Handling events
 ```lua
 -- Component method that responds to events
-function MyComponent:eventName(dt, actorEvent, param1, param2)
+function myComponent:eventName(dt, actorEvent, param1, param2)
     -- Handle the event
 end
 ```
