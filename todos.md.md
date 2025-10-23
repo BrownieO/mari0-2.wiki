@@ -27,6 +27,7 @@
     - [ ] Game match system (Level change, respawn and game over)
     - [ ] Un-hardcode big to small progression
     - [ ] Invincibility frames
+- [ ] Static and intangible actors
 - [ ] Frog physics
 - [ ] Fix camera
     - [ ] Vertical tracking
