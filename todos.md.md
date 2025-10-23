@@ -33,7 +33,7 @@
 
 ### Content
 - [ ] Enemies
-    - [ ] Grabbing stuff (Check other fork)
+    - [ ] Grabbing stuff
 - [ ] World map
 - [ ] Autoscroll
 - [ ] Backgrounds
