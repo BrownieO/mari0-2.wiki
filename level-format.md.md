@@ -7,12 +7,12 @@ You can load multiple tilesets. Also, you can assign a custom ID to each tile on
 ## Layers
 - Each layer is a Lua array
 - The array results in a level rotated 90° clockwise and flipped horizontally.
-- **The offset feature is currently broken!**
+- **The offset feature is currently broken**
 
 ## Entities
 Entities go on a separate table.
 
-It contains the filename of each actor and its tile coordinates in rational numbers **(actor coordinates are 1-indexed!)**
+It contains the filename of each actor and its tile coordinates in rational numbers (1-indexed)
 
 I also added support for changing its properties.
 
