@@ -26,7 +26,7 @@
 - [x] Power up/power down code
     - [ ] Un-hardcode big to small progression
     - [ ] Invincibility frames
-    - [ ] Respawn and game over
+    - [ ] Game match system (Level change, respawn and game over)
 - [ ] Frog physics
 - [ ] Fix camera
     - [ ] Vertical tracking
@@ -36,5 +36,5 @@
     - [ ] Grabbing stuff (Check other fork)
 - [ ] World map
 - [ ] Autoscroll
-- [ ] Sound
 - [ ] Particles
+- [x] Sound
