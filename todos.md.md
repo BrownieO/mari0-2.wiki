@@ -3,7 +3,7 @@
 ## Editor related stuff
 ### Core
 * [ ] The whole mappack structure thing
-  * [ ] Map options
+  * [ ] Edit map options
   * [ ] "New Map"
   * [x] Save function
   * [x] Load function 
@@ -36,5 +36,6 @@
     - [ ] Grabbing stuff (Check other fork)
 - [ ] World map
 - [ ] Autoscroll
+- [ ] Backgrounds
 - [ ] Particles
 - [x] Sound
