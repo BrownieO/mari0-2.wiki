@@ -24,9 +24,9 @@
 - [x] Animated tiles (graphics only)
 - [x] Swim physics
 - [x] Power up/power down code
+    - [ ] Game match system (Level change, respawn and game over)
     - [ ] Un-hardcode big to small progression
     - [ ] Invincibility frames
-    - [ ] Game match system (Level change, respawn and game over)
 - [ ] Frog physics
 - [ ] Fix camera
     - [ ] Vertical tracking
