@@ -1,4 +1,5 @@
 * [Home](./)
+* [Gotchas](./gotchas.md)
 * [Todos](./todos.md)
 * [Developer Features](./developer-features.md)
 ---
