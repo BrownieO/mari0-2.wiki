@@ -1,6 +1,6 @@
 * [Home](./)
-* [Gotchas](./gotchas.md)
 * [Todos](./todos.md)
+* [Gotchas](./gotchas.md)
 * [Developer Features](./developer-features.md)
 ---
 Reference
