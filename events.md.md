@@ -7,7 +7,7 @@ Instead, here an object only needs to send a message. Then, the receiving object
 
 ## Triggering events
 ```lua
-self.actor:event("eventName", dt, param1, param2)
+actor:event("eventName", dt, param1, param2)
 ```
 ## Handling events
 ```lua
