@@ -22,7 +22,7 @@ I also added support for changing its properties.
 
 ## Full structure
 ```lua
-retur## n {
+return {
     -- The tilesets
     tileMaps = {"tilemap1", "tilemap2"},
     
