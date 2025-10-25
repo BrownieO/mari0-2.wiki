@@ -44,5 +44,6 @@ return {
     },
     
     backgroundColor = {r, g, b},
+    music = "music-name"
 }
 ```
