@@ -36,7 +36,7 @@
 29. Koopaling defeat
 30. Boom-boom defeat
 31. Game over
-32. Lost life
+32. Lost life (death)
 
 ## Sounds (WIP)
 33. Incorrect buzzer
@@ -48,14 +48,14 @@
 39. Pause
 40. Small Mario jump
 41. Shoot fireball
-42. Pipe/Power down
+42. Pipe/Power down (pipe/shrink)
 43. Kick shell
 44. Stomp goomba
-45. Bump bloc
+45. Bump block
 46. Big mario jump
-47. Obtain Super Leaf/transform?
+47. Obtain Super Leaf/transform
 48. 1-up
-49. Obtain Power-Up
+49. Obtain Power-Up (mushroom-eat)
 50. Match cards minigame cursor
 51. Explosion
 52. Vine beanstalk
