@@ -16,12 +16,13 @@ It contains the filename of each actor and its tile coordinates in rational numb
 
 I also added support for changing its properties.
 
-## backgroundColor 
-A sRGB 0-255 tristimulus array.
+## Properties 
+- backgroundColor: `list (sRGB 0-255)`
+- music: `string`
 
 ## Full structure
 ```lua
-return {
+retur## n {
     -- The tilesets
     tileMaps = {"tilemap1", "tilemap2"},
     
