@@ -62,7 +62,7 @@
 53. Item appears/sprouts from block
 54. Coin
 55. Skid/slide
-56. Map enemy/bro moves
+56. Map bro moves
 57. Ship departs
 58. Boomerang
 59. Flame
