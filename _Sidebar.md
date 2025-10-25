@@ -14,3 +14,6 @@ Reference
     * [palettable](./palettable.md)
   * smb3
     * [movement](./movement.md)
+---
+Resources
+* [Music and sound list](./sound-list.md)
