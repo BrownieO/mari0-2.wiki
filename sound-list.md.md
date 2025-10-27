@@ -1,6 +1,7 @@
 # SMB3 music and sound list
 - Player: NSFPplay 2.5 English
-- Exporter: Famistudio at 128 kbps
+- Exporter: Famistudio.
+- Bitrate: 192 kbps (music), 128 kbps (sounds)
 
 ## Music
 1. Grass land
