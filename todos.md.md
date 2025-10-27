@@ -40,8 +40,3 @@
 - [ ] Backgrounds
 - [ ] Particles
 - [x] Sound
-
-## Utility scripts
-- [ ] Accept console flags
-- [ ] Auto grid size by number of elements
-- [ ] A script to pack tiles?
