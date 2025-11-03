@@ -12,4 +12,4 @@ end
 ```
 
 ## Cache
-Cache gets cleared while a map loads. Avoid reading nil cache (see [#18](https://github.com/BrownieO/mari0-2/issues/18)).
+Cache gets cleared while a map loads. Reading nil cache crashes the game (see [#18](https://github.com/BrownieO/mari0-2/issues/18)).
