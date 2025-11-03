@@ -10,3 +10,6 @@ function isHurtByContact:leftCollision(dt, actorEvent, obj2)`
     self:resolve("right", obj2)`
 end
 ```
+
+## Cache
+Cache gets cleared while a map loads. Avoid reading nil cache (see [#18](https://github.com/BrownieO/mari0-2/issues/18)).
