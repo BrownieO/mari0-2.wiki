@@ -1,6 +1,8 @@
 # Components
 A component is a module containing methods with logic for the actors.
 
+Each component must perform a specific and reusable role on an actor. Multiple tasks should be prompted by events.
+
 ## Structure
 ```lua
 local Component = require "class.Component"
