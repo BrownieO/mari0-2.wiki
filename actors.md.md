@@ -11,6 +11,7 @@ return {
     quadHeight = 16,
     centerX = 8,
     centerY = 9,
+    --static = true,
     
     components = {
         ["folder.componentName"] = { key = "value" },
