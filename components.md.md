@@ -6,28 +6,28 @@ Each component must perform a specific and reusable role on an actor, and each t
 ## Structure
 ```lua
 local Component = require "class.Component"
-local MyComponent = class("category.myComponent", Component)
+local myComponent = class("category.myComponent", Component)
 
 -- Define expected arguments with validation
-MyComponent.argList = {
+myComponent.argList = {
     {"argumentName", "validation|types", defaultValue},
     {"requiredArg", "required|number"},
     {"optionalArg", "string", "default"},
 }
 
-function MyComponent:initialize(actor, args)
+function myComponent:initialize(actor, args)
     Component.initialize(self, actor, args)
     -- Custom initialization code
 end
 
 -- Component methods (called by the actor system)
-function MyComponent:update(dt)
+function myComponent:update(dt)
     -- Update logic
 end
 
-function MyComponent:someEvent(...)
+function myComponent:someEvent(...)
     -- Event handling
 end
 
-return MyComponent
+return myComponent
 ```
