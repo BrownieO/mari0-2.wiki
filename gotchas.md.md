@@ -6,7 +6,7 @@ The game uses the palette of FCEUX [[1](https://github.com/BrownieO/mari0-2/comm
 ## Cache
 
 ## Units
-In scripts, dimensions are expressed in blocks per second. To use the values in the physics guide, multiply them by 16*60.
+The game accepts dimensions in blocks per second. To use the values in the physics guide, multiply them by 16*60.
 
 # Footguns
 
