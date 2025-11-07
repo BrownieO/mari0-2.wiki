@@ -29,7 +29,7 @@
     - [x] Un-hardcode big to small progression
     - [ ] Invincibility frames
 - [ ] Static and intangible actors
-- ~~[ ] Frog physics~~ Bleh, take Balloon Mario for now.
+- [ ] ~~Frog physics~~ Bleh, take Balloon Mario for now.
 - [ ] Fix camera
     - [ ] Vertical tracking
 
