@@ -1,5 +1,11 @@
 # Easter eggs
 
+### lib/class/Level.lua
+```lua
+function Level:update(dt)
+    self.timeLeft = math.max(0, self.timeLeft-(60/42)*dt) -- that's 42.86% more second, per second!
+```
+
 ### lib/Gui3/Element.lua
 ```lua
 assert(self ~= element, "You can't add an element to itself. That's stupid.")
