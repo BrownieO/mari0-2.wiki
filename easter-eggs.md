@@ -1,5 +1,14 @@
 # Easter eggs
 
+### componentLoader.lua
+```lua
+-- clean up the string
+
+path = path:gsub("/", ".") -- replace / with .
+path = path:sub(1, -5) -- remove .lua
+name = path:sub(12) -- really?
+```
+
 ### lib/class/Level.lua
 ```lua
 function Level:update(dt)
@@ -26,4 +35,12 @@ assert(stampMap.paddings[i] <= compareTo, string.format("StampMap \"%s\" from th
 return {
     name = "It's the Super Mario Brothers Super Show!",
     description = "Dada-da, dada-da, Da! Swing your arms from side to side c'mon it's time to go do the multi-line!",
+```
+
+### util.lua
+```lua
+-- this is really bad and only works for what I am doing with it
+local function escapeStr(str)
+    return str:gsub("\\", "\\\\")
+end
 ```
