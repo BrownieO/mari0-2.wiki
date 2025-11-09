@@ -1,6 +1,6 @@
 * [Home](./)
 ---
-For devs
+Development info
 * [Todos](./todos.md)
 * [Gotchas](./gotchas.md)
 * [Developer Features](./developer-features.md)
