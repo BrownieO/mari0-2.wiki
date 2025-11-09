@@ -7,6 +7,6 @@ The lovebird debugger and the JProf profiler are supported, and are enabled in t
 `controls.lua`also includes 3 debug keybinds:
 - `Pause`: Toggle pause/play state
 - `#`: Advance frame (you can rebind it)
-- `P`: Enable Invincibility Star state
+- `P`: Enable Invincibility Star state (`smb3.star`)
 
 Finally, the level editor contains a debug window. For now, it only features an instant power-up giver.
