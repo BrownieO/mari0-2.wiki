@@ -20,3 +20,10 @@ assert(tileMapCode, string.format("Map tried to tell me that it uses the tilemap
 ```lua
 assert(stampMap.paddings[i] <= compareTo, string.format("StampMap \"%s\" from the TileMap \"%s\" had a padding[%s] bigger than its own size. I hope I don't have to explain how nonsensical that is.", stampMap.name, name, i))
 ```
+
+### mappacks/smb3/settings.lua
+```lua
+return {
+    name = "It's the Super Mario Brothers Super Show!",
+    description = "Dada-da, dada-da, Da! Swing your arms from side to side c'mon it's time to go do the multi-line!",
+```
