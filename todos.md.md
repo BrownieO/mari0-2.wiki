@@ -24,10 +24,10 @@
 - [x] Animated tiles (graphics only)
 - [x] Swim physics
 - [x] Power up/power down code
-    - [ ] Cutscenes
     - [x] Game match system (Level change, respawn and game over)
     - [x] Un-hardcode big to small progression
     - [ ] Invincibility frames
+    - [ ] Cutscenes
 - [x] Static and intangible actors
 - [ ] ~~Frog physics~~ Bleh, take Balloon Mario for now.
 - [ ] Fix camera
