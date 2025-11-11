@@ -38,6 +38,8 @@
     - [ ] Grabbing stuff
 - [ ] World map
 - [ ] Autoscroll
+
+### Aesthetic
 - [ ] Backgrounds
 - [ ] Particles
 - [x] Sound
