@@ -2,6 +2,9 @@
 
 ## Editor related stuff
 ### Core
+* [x] Minimap
+* [x] Restrict camera to map boundaries
+* [x] Pan tool
 * [ ] The whole mappack structure thing
   * [ ] Edit map options
   * [ ] "New Map"
@@ -10,9 +13,6 @@
 * [ ] Stamp menu
   * [ ] Click stamp to select it
   * [ ] Save stamps (to where?)
-* [x] Minimap
-* [x] Restrict camera to map boundaries
-* [x] Pan tool
 
 ### Content
 - [ ] Entities
