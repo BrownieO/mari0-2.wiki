@@ -29,8 +29,8 @@
     - [ ] Invincibility frames
     - [ ] Cutscenes
 - [x] Static and intangible actors
-- [ ] Fix camera
-    - [ ] Vertical tracking
+- [x] Fix camera(?)
+    - [x] Vertical tracking
 - [ ] ~~Frog physics~~ Bleh, take Balloon Mario for now.
 
 ### Content
