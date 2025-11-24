@@ -1,5 +1,5 @@
 # palettable
-The `palettable` component enables sprite recolors.
+The `palettable` component allows sprites to be recolored.
 
 The actual recolor is performed by the shader of the `paletteShader` library. 
 
@@ -29,7 +29,7 @@ In the future, the `settingsLoader.lua` module will change the colors of each pl
 - **Required**
 - Type: `palette (sRGB 0-255)`
 
-The palette of the actor's image.
+The palette of the actor's image file.
 
 ### defaultPalette
 - Type: `palette (sRGB 0-255)`
