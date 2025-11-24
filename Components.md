@@ -1,4 +1,3 @@
-# Components
 A component is a module containing methods with logic for the actors.
 
 Each component must perform a specific and reusable role on an actor, and each task should be prompted by an event.
