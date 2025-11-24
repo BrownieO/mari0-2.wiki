@@ -1,4 +1,3 @@
-# Level format
 The level format is made of Lua arrays with tile layers, an entity table and properties.
 
 ## Tilemaps
