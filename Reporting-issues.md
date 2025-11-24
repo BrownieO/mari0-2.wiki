@@ -1,11 +1,17 @@
-⚠️ Do search related issues before posting.
+Report issues [here](https://github.com/BrownieO/mari0-2/issues/new/choose)
 
-## Categories
-### Bugs and crashes
-Please report any bugs you find, even if you are unable to fix them.
+⚠️ Do search related issues before posting.
 
 Reports without the following information won't be investigated:
 - A descriptive title
+- Time and place of the issue
+
+## Categories
+
+### Bugs and crashes
+Please report any bugs you find, even if you are unable to fix them.
+
+Those reports also requires the following information:
 - Reproduction steps
 - Traceback log if available
 
