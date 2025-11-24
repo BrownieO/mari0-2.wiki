@@ -8,7 +8,7 @@ Development info
 ---
 Reference
 * [Level Format](./Level-format)
-* [Events](./events.md)
+* [Events](./Events)
 * [Actors](./actors.md)
 * [Components](./components.md)
   * Movement
