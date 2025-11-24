@@ -3,7 +3,7 @@
 Development info
 * [Todos](./todos.md)
 * [Gotchas](./gotchas.md)
-* [Developer Features](./developer-features.md)
+* [Developer Features](./Developer-features)
 * [Reporting issues](./Reporting-issues)
 ---
 Reference
