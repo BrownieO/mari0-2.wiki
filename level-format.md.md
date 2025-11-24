@@ -30,10 +30,10 @@ return {
     lookups = {{tileMapIndex, tileID}, ...},
     
     layers = {{
-        x = 0, y = 0,           -- Layer offset
+        x = 0, y = 0,           -- Layer offset (broken)
         map = {                 -- Tile grid
-            {tileID, tileID, ...},  -- Column 1
-            {tileID, tileID, ...},  -- Column 2
+            {topTileID, tileID, ..., bottomTileId},  -- Column 1
+            {topTileID, tileID, ..., bottomTileId},  -- Column 2
             ...
         }
     }},
