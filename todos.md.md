@@ -1,6 +1,7 @@
 # To-dos
 
 ## Overview
+* [ ] Code review
 * [ ] Complete level editor
 * [ ] Mappack customizability
 * [ ] Parity with Super Mario Bros 1
