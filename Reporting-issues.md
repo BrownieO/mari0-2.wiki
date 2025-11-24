@@ -8,17 +8,20 @@ Reports without the following information won't be investigated:
 
 ## Categories
 
-### Bugs and crashes
-Please report any bugs you find, even if you are unable to fix them.
+### Security, documentation, etc.
+Please report any issues you find, even if you are unable to fix them.
 
-Those reports also requires the following information:
+### Bugs and crashes
+Same as above.
+
+This category also requires the following information:
 - Reproduction steps
 - Traceback log if available
 
-## Additions
+### Additions
 I'd appreciate if you added the missing features yourself.
 
-## User Experience
+### User Experience
 This category is for you to question our design choices.
 
 If I discover that there's no better or simpler way of doing things, I'll warn future users with the [gotchas](https://github.com/BrownieO/mari0-2/wiki/gotchas.md) page.
