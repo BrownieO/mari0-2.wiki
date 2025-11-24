@@ -9,7 +9,7 @@ Development info
 Reference
 * [Level Format](./Level-format)
 * [Events](./Events)
-* [Actors](./actors.md)
+* [Actors](./Actors.md)
 * [Components](./components.md)
   * Movement
     * [truffleShuffle](./truffleShuffle.md)
