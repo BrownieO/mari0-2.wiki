@@ -1,10 +1,11 @@
 * [Home](./)
+* [Todos](./todos.md)
+* [Running the game](./Running-the-game)
+* [Reporting issues](./Reporting-issues)
 ---
 Development info
-* [Todos](./todos.md)
 * [Gotchas](./gotchas.md)
 * [Developer Features](./Developer-features)
-* [Reporting issues](./Reporting-issues)
 ---
 Reference
 * [Level Format](./Level-format)
