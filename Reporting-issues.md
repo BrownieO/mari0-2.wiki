@@ -10,7 +10,7 @@ Reports without the following information will **not** be investigated:
 
 Report your issue [here](https://github.com/BrownieO/mari0-2/issues).
 
-## Special categories
+## Special types
 
 ### Additions
 I'd appreciate if you added the missing features yourself.
