@@ -1,20 +1,20 @@
 # Level format
-The level format is composed entirely of Lua arrays with tilemaps, coordinates and properties. It's improved over the prequel's.
+The level format is made of Lua arrays with tile layers, an entity table and properties.
 
 ## Tilemaps
-You can load multiple tilesets. Also, you can assign a custom ID to each tile on a per-level basis.
+You can load multiple tilesets per level. Also, you can assign a custom ID (lookup) to each tile on a per-level basis.
 
 ## Layers
-- Each layer is a Lua array
-- The array results in a level rotated 90° clockwise and flipped horizontally.
-- **The offset feature is currently broken**
+- Each layer is a Lua array of tile lookups
+- The layers result in a level rotated 90° clockwise and flipped horizontally.
+- **The offset and movement feature is currently broken**
 
 ## Entities
 Entities go on a separate table.
 
-It contains the filename of each actor and its tile coordinates in rational numbers (1-indexed)
+It contains the filename of each actor and their tile coordinates in rational numbers (1-indexed)
 
-I also added support for changing its properties.
+**New**: You can customize actor components.
 
 ## Properties 
 - backgroundColor: `list (sRGB 0-255)`
