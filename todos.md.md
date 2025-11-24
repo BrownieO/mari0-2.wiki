@@ -34,11 +34,14 @@
 - [x] Animated tiles (graphics only)
 - [x] Swim physics
 - [x] Power up/power down code
-    - [x] Game match system (Level change, respawn and game over)
-    - [x] Un-hardcode big to small progression
+    - [x] Damage component
+    - [x] Progression component
+    - [x] Level change and respawn
     - [ ] Invincibility frames
     - [ ] Cutscenes
-- [x] Static and intangible actors
+    - [ ] Animations
+- [x] Static actors
+- [x] Collision masks
 - [x] Fix camera(?)
     - [x] Vertical tracking
 - [ ] ~~Frog physics~~ Bleh, take Balloon Mario for now.
@@ -48,6 +51,8 @@
     - [ ] Grabbing stuff
 - [ ] World map
 - [ ] Autoscroll
+    - [ ] Rails
+- [ ] Levels
 
 ### Aesthetic
 - [ ] Backgrounds
