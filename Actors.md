@@ -1,5 +1,5 @@
 # Actors
-Actors include both player power-up forms and other entities. Their templates contain properties and components.
+Actors include both player power-up forms and other entities. Their creation needs templates with properties and components.
 
 ## Template structure
 ```lua
