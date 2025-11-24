@@ -49,6 +49,7 @@
 ### Content
 - [ ] Enemies
     - [ ] Grabbing stuff
+- [ ] Entities
 - [ ] World map
 - [ ] Autoscroll
     - [ ] Rails
