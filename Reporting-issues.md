@@ -2,7 +2,7 @@
 
 ## Categories
 ### Bugs and crashes
-Please report those issues, even if you don't fix them.
+Please report any bugs you find, even if you are unable to fix them.
 
 Reports without the following information won't be investigated:
 - A descriptive title
@@ -10,7 +10,7 @@ Reports without the following information won't be investigated:
 - Traceback log if available
 
 ## Additions
-I'd appreciate if you add the missing features yourelf.
+I'd appreciate if you added the missing features yourself.
 
 ## User Experience
 This category is for you to question our design choices.
