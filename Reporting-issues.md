@@ -1,12 +1,12 @@
 ## Before posting
-- Search if the issue already exists
-- If a crash log has a message, try to solve the problem manually.
+- Search if the issue is already posted
+- If a crash log has a message, try to solve the problem manually
 
 Reports without the following information will **not** be investigated:
 - A descriptive title
 - Time and place of the issue
 
-Report youe issue [here](https://github.com/BrownieO/mari0-2/issues
+Report youe issue [here](https://github.com/BrownieO/mari0-2/issues)
 
 ## Categories
 
