@@ -49,6 +49,7 @@
 ### Content
 - [ ] Enemies
     - [ ] Grabbing stuff
+    - [ ] Plucking stuff
 - [ ] Entities
 - [ ] World map
 - [ ] Autoscroll
