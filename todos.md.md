@@ -1,5 +1,13 @@
 # To-dos
 
+## Overview
+* [ ] Complete level editor
+* [ ] Parity with Super Mario Bros 1
+* [ ] Parity with Super Mario Bros 3
+* [ ] Parity with Super Mario Advance 4
+* [ ] Parity with Portal 1
+* [ ] Parity wity Portal 2
+
 ## Editor related stuff
 ### Core
 * [x] Minimap
