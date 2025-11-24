@@ -5,20 +5,12 @@
 Reports without the following information will **not** be investigated:
 - A descriptive title
 - Time and place of the issue
+- Reproduction steps for bugs
+- Crash log if available
 
 Report your issue [here](https://github.com/BrownieO/mari0-2/issues).
 
-## Categories
-
-### Security, documentation, etc.
-Please report any issues you find, even if you are unable to fix them.
-
-### Bugs and crashes
-Same as above.
-
-This category also requires the following information:
-- Reproduction steps
-- Crash log if available
+## Special categories
 
 ### Additions
 I'd appreciate if you added the missing features yourself.
