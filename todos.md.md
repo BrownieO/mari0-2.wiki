@@ -2,6 +2,7 @@
 
 ## Overview
 * [ ] Complete level editor
+* [ ] Mappack customizability
 * [ ] Parity with Super Mario Bros 1
 * [ ] Parity with Super Mario Bros 3
 * [ ] Parity with Super Mario Advance 4
