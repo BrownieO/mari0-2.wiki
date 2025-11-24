@@ -10,7 +10,7 @@ Reference
 * [Level Format](./Level-format)
 * [Events](./Events)
 * [Actors](./Actors)
-* [Components](./components.md)
+* [Components](./Components)
   * Movement
     * [truffleShuffle](./truffleShuffle.md)
   * Misc
