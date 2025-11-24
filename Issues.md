@@ -15,4 +15,4 @@ I'd appreciate if you add the missing features yourelf.
 ## User Experience
 This category is for you to question our design choices.
 
-Usually, I discover that there's no better way of doing things. So, I warn future users with the gotchas page.
+Usually, I discover that there's no better or simpler way of doing things. So, I warn future users with the [gotchas](https://github.com/BrownieO/mari0-2/wiki/gotchas.md) page.
