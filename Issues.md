@@ -7,7 +7,7 @@ Please report those issues, even if you don't fix them.
 Reports without the following information won't be investigated:
 - A descriptive title
 - Reproduction steps
-- Traceback log if applicable
+- Traceback log if available
 
 ## Additions
 I'd appreciate if you add the missing features yourelf.
