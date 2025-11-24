@@ -7,7 +7,7 @@ Development info
 * [Reporting issues](./Reporting-issues)
 ---
 Reference
-* [Level Format](./level-format.md)
+* [Level Format](./Level-format)
 * [Events](./events.md)
 * [Actors](./actors.md)
 * [Components](./components.md)
