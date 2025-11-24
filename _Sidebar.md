@@ -4,7 +4,7 @@ Development info
 * [Todos](./todos.md)
 * [Gotchas](./gotchas.md)
 * [Developer Features](./developer-features.md)
-* [Issues](./issues)
+* [Issues](./Issues)
 ---
 Reference
 * [Level Format](./level-format.md)
