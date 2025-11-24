@@ -24,4 +24,4 @@ I'd appreciate if you added the missing features yourself.
 ### User Experience
 This category is for you to question our design choices.
 
-If I discover that there's no better or simpler way of doing things, I'll warn future users with the [gotchas](https://github.com/BrownieO/mari0-2/wiki/gotchas.md) page.
+If I discover that there's no better or simpler alternative, I'll warn future users with the [gotchas](https://github.com/BrownieO/mari0-2/wiki/gotchas.md) page.
