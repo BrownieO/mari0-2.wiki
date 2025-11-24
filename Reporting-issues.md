@@ -6,7 +6,7 @@ Reports without the following information will **not** be investigated:
 - A descriptive title
 - Time and place of the issue
 
-Report issues [here](https://github.com/BrownieO/mari0-2/issues/new/choose)
+Report youe issue [here](https://github.com/BrownieO/mari0-2/issues
 
 ## Categories
 
