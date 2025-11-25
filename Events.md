@@ -3,7 +3,7 @@ Events are the communication method used between components, systems and LÖVE.
 In systemic programming, it is bad practice to perform actions directly on other objects.
 Instead, here an object only needs to send a message. Then, the receiving objects act by themselves.
 
-The `dt` and `actorEvent` parameters aren't mandatory. You can include the dt only or both parameters when you need the actorEvent for the bind() method.
+The `dt` and `actorEvent` parameters aren't mandatory. You can include the dt only or both parameters.
 
 ## Triggering events
 ```lua
