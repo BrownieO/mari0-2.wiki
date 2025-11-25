@@ -10,12 +10,12 @@ Reports without the following information will **not** be investigated:
 
 Report your issue [here](https://github.com/BrownieO/mari0-2/issues).
 
-## Special types
+## Special categories
 
 ### Additions
-I'd appreciate if you added the missing features yourself.
+I'd appreciate if you added the missing features yourself. Otherwise, please propose informed ways of implementing the requested features.
 
 ### User Experience
-This category is for you to question our design choices.
+This category is for your feedback on our design choices.
 
-If I discover that there's no better or simpler alternative, I'll warn future users with the [gotchas](https://github.com/BrownieO/mari0-2/wiki/gotchas.md) page.
+If I discover that there's no better or simpler design alternative, I'll warn future users with the [gotchas](https://github.com/BrownieO/mari0-2/wiki/gotchas.md) page.
