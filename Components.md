@@ -16,7 +16,7 @@ myComponent.argList = {
 
 function myComponent:initialize(actor, args)
     Component.initialize(self, actor, args)
-    -- Used to set actor variables
+    -- Use when setting actor variables
 end
 
 -- Component methods (called by the actor system)
