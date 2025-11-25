@@ -5,6 +5,7 @@
 * [ ] Complete level editor
 * [ ] Mappack customizability
 * [ ] Parity with Super Mario Bros 1
+* [ ] Parity with Super Mario Maker 1
 * [ ] Parity with Super Mario Bros 3
 * [ ] Parity with Super Mario Advance 4
 * [ ] Parity with Portal 1
@@ -37,11 +38,12 @@
     - [x] Damage component
     - [x] Progression component
     - [x] Level change and respawn
-    - [ ] Invincibility frames
+    - [x] Invincibility frames
+    - [ ] Actor transparency
     - [ ] Cutscenes
     - [ ] Animations
 - [x] Static actors
-- [x] Collision masks
+- [x] Collision masks (pls improve ux)
 - [x] Fix camera(?)
     - [x] Vertical tracking
 - [ ] ~~Frog physics~~ Bleh, take Balloon Mario for now.
@@ -54,7 +56,6 @@
 - [ ] World map
 - [ ] Autoscroll
     - [ ] Rails
-- [ ] Levels
 
 ### Aesthetic
 - [ ] Backgrounds
