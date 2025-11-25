@@ -26,3 +26,5 @@ Cache gets cleared while a map loads. Reading nil cache crashes the game (see [#
 If you make a mistake while creating the following content, the game will crash (see [#9](https://github.com/BrownieO/mari0-2/issues/9)):
 - Levels
 - Player animation components
+- Stamps
+- Tilesets
