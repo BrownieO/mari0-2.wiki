@@ -23,7 +23,7 @@ Footguns are like gotchas but more severe.
 Cache gets cleared while a map loads. Reading nil cache crashes the game (see [#18](https://github.com/BrownieO/mari0-2/issues/18)).
 
 ## User generated content
-If you make a mistake while creating the following content, the game will crash (see [#9](https://github.com/BrownieO/mari0-2/issues/9)):
+If you make a mistake while creating the following content, the game will crash (see [#9](https://github.com/BrownieO/mari0-2/issues/9) and [Easter eggs](../easter-eggs)):
 - Levels
 - Player animation components
 - Stamps
