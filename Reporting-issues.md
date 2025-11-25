@@ -8,7 +8,7 @@ Reports without the following information will **not** be investigated:
 - Reproduction steps for bugs
 - Crash log if available
 
-Report your issue [here](https://github.com/BrownieO/mari0-2/issues).
+Report your issues [here](https://github.com/BrownieO/mari0-2/issues).
 
 ## Special categories
 
