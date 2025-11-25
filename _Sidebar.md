@@ -1,6 +1,7 @@
 Welcome
 * [Home](./)
 * [Running the game](./Running-the-game)
+* [Running the utilities](./Running-the-utilities)
 * [Reporting issues](./Reporting-issues)
 * [Todos](./todos.md)
 ---
