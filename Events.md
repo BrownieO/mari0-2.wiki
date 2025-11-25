@@ -1,4 +1,4 @@
-Events are the communication method used between components, systems and Löve.
+Events are the communication method used between components, systems and LÖVE.
 
 In systemic programming, it is bad practice to perform actions directly on other objects.
 Instead, here an object only needs to send a message. Then, the receiving objects act by themselves.
@@ -11,7 +11,6 @@ actor:event("eventName", dt, param1, param2)
 ```
 ## Handling events
 ```lua
--- Component method that responds to events
 function myComponent:eventName(dt, actorEvent, param1, param2)
     -- Handle the event
 end
