@@ -17,7 +17,7 @@ It contains the filename of each actor and their tile coordinates in rational nu
 
 ## Properties 
 - backgroundColor: `list (sRGB 0-255)`
-- **New:** music: `string`
+- music: `string` (new!)
 
 ## Full structure
 ```lua
