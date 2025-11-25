@@ -11,6 +11,14 @@ This repo includes utility programs to help you create content for the game.
 ### Level OCR
 This reads an image of a full level and converts it into an array of tile IDs, which you can paste on a level file.
 
-It also can output an image of all the unique tiles in order, so you can write the lookups.
+It also can output an image of all the unique tiles in order, so you can write the tile lookup table.
 
-You need to make the background of the image a solid color and erase all the entities beforehand.
+You need to make the background of the level image into a solid color and also erase all the entities beforehand. Check the example images of the folder.
+
+### Number grid
+This Generates an image of a grid with each cell numbered.
+
+This is useful to author tilesets, etc.
+
+### Update level
+This updates a Mari0 level array to use the Mari0 2 format. TODO: Accept the level of the user via console
