@@ -1,4 +1,5 @@
-1. Install Python
-2. Open a terminal
-3. Open the scripts with the terminal
-4. Follow the instructions on screen
+1. Install Python. Ensure it's added to PATH
+2. Download the scripts from [utilities](https://github.com/BrownieO/mari0-2/tree/master/utilities)
+3. Open a terminal
+4. Open a script with the terminal
+5. Follow the instructions on screen
