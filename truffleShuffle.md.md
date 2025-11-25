@@ -1,6 +1,6 @@
 # truffleShuffle
 
-The actor will move at a constant (horizontal?) speed until hitting any obstacle, at which point they instantly turn around.
+The actor will have a constant horizontal speed until hitting any obstacle, at which point they instantly turn around.
 
 ```lua
 ["movement.truffleShuffle"] = {
