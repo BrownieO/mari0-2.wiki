@@ -20,7 +20,8 @@
   * [ ] Edit map options
   * [ ] "New Map"
   * [x] Save function
-  * [x] Load function 
+  * [x] Load function
+  * [x] Level select UI
 * [ ] Stamp menu
   * [ ] Click stamp to select it
   * [ ] Save stamps (to where?)
