@@ -16,16 +16,17 @@ myComponent.argList = {
 
 function myComponent:initialize(actor, args)
     Component.initialize(self, actor, args)
-    -- Custom initialization code
+    -- Used to set actor variables
 end
 
 -- Component methods (called by the actor system)
+
 function myComponent:update(dt)
-    -- Update logic
+    -- Called each frame
 end
 
 function myComponent:someEvent(...)
-    -- Event handling
+    -- Called on event
 end
 
 return myComponent
