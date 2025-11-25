@@ -1,5 +1,3 @@
-# Easter eggs
-
 ### componentLoader.lua
 ```lua
 -- clean up the string
