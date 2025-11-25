@@ -1,4 +1,4 @@
-This repo includes utility programs to help you create content for the game.
+This repo includes utility scripts to help you create content for the game.
 
 ## Running
 1. Install Python. Ensure it's added to PATH
@@ -9,16 +9,16 @@ This repo includes utility programs to help you create content for the game.
 
 ## Reference
 ### Level OCR
-This reads an image of a full level and converts it into an array of tile IDs, which you can paste on a level file.
+This script reads an image of a full level and converts it into an array of tile IDs, which you can paste on a level file.
 
 It also can output an image of all the unique tiles in order, so you can write the tile lookup table.
 
-You need to make the background of the level image into a solid color and also erase all the entities beforehand. Check the example images of the folder.
+You need to make the background of the level image into a solid color and also erase all the entities beforehand. The folder contains example images.
 
 ### Number grid
-This Generates an image of a grid with each cell numbered.
+This script generates an image of a grid with each cell numbered.
 
 This is useful to author tilesets, etc.
 
 ### Update level
-This updates a Mari0 level array to use the Mari0 2 format. TODO: Accept the level of the user via console
+This script updates a Mari0 level array to use the Mari0 2 format. TODO: Accept the level of the user via console
