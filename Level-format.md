@@ -1,4 +1,4 @@
-The level format is made of Lua arrays with tile layers, an entity table and properties.
+Levels are Lua files with tables for tile layers, entities and properties.
 
 ## Tilemaps
 You can load multiple tilesets per level. Also, you can assign a custom ID (lookup) to each tile on a per-level basis.
@@ -17,7 +17,7 @@ It contains the filename of each actor and their tile coordinates in rational nu
 
 ## Properties 
 - backgroundColor: `list (sRGB 0-255)`
-- music: `string`
+- **New:** music: `string`
 
 ## Full structure
 ```lua
