@@ -1,10 +1,10 @@
 # To-dos
 The game is currently at the prototype phase. Some systems need to be created before adding content.
 
-## Overview
+## Vision
 * [ ] Code review
 * [ ] Complete level editor
-* [ ] Mappack customizability
+* [ ] Mappack customization
 * [ ] Parity with Super Mario Bros 1
 * [ ] Parity with Super Mario Maker 1
 * [ ] Parity with Super Mario Bros 3
@@ -41,7 +41,7 @@ The game is currently at the prototype phase. Some systems need to be created be
     - [x] Progression component
     - [x] Level change and respawn
     - [x] Invincibility frames
-    - [ ] Actor transparency
+    - [x] Actor transparency
     - [ ] Cutscenes
     - [ ] Animations
 - [x] Static actors
