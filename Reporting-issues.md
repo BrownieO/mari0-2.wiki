@@ -13,7 +13,7 @@ Report your issues [here](https://github.com/BrownieO/mari0-2/issues).
 ## Special categories
 
 ### Additions
-I'd appreciate if you added the missing features yourself. Otherwise, please propose informed ways of implementing the requested features.
+I'd appreciate if you added the missing features yourself. Otherwise, please propose informed ways of implementing the absent features.
 
 ### User Experience
 This category is for your feedback on our design choices.
