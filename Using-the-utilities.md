@@ -21,4 +21,4 @@ This script generates an image of a grid with each cell numbered.
 This is useful to author tilesets, etc.
 
 ### Update level
-This script updates a Mari0 level array to use the Mari0 2 format. TODO: Accept the level of the user via console
+This script tries to update a Mari0 level array to use the Mari0 2 format.
