@@ -43,11 +43,11 @@
 32. Lost life (death)
 
 ## Sounds (WIP)
-33. Incorrect buzzer
-34. Map Mario has success?
-35. Map Mario appears
+33. Minigame incorrect buzzer
+34. Minigame correct sting
+35. Inventory
 36. Enter level
-37. Map cursor beep thingy
+37. Map cursor beep
 38. Enter new map
 39. Pause
 40. Small Mario jump
@@ -60,7 +60,7 @@
 47. Obtain Super Leaf/transform
 48. 1-up
 49. Obtain Power-Up (mushroom-eat)
-50. Match cards minigame cursor
+50. Minigame cursor
 51. Explosion
 52. Vine beanstalk
 53. Item appears/sprouts from block
