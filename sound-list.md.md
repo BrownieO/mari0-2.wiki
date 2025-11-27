@@ -5,6 +5,7 @@
 - Exporter: Famistudio.
 - Bitrate: 192 kbps for music, 128 kbps for sounds
     - Brotip: Use the "export intro separately" feature to avoid clicks.
+- Pattern length: 16 frames
 
 ## Music
 1. Grass land
@@ -42,7 +43,7 @@
 31. Game over
 32. Lost life (death)
 
-## Sounds (WIP)
+## Sounds
 33. Minigame incorrect buzzer
 34. Minigame correct sting
 35. Inventory
