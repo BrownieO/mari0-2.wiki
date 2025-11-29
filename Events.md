@@ -7,7 +7,7 @@ The `dt` and `actorEvent` parameters aren't mandatory. You can include the dt on
 
 ## Triggering events
 ```lua
-actor:event("eventName", dt, param1, param2)
+self.actor:event("eventName", dt, param1, param2)
 ```
 ## Handling events
 ```lua
