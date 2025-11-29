@@ -1,9 +1,9 @@
 Welcome
 * [Home](./)
+* [Todos](./todos.md)
 * [Running the game](./Running-the-game)
 * [Using the utilities](./Using-the-utilities)
 * [Reporting issues](./Reporting-issues)
-* [Todos](./todos.md)
 ---
 Development info
 * [Gotchas](./gotchas.md)
