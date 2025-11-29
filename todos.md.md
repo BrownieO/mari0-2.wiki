@@ -28,8 +28,8 @@ The game is currently at the prototype phase. Some systems need to be created be
   * [ ] Save stamps (to where?)
 
 ### Content
+- [x] Text input GUI
 - [ ] Entities
-- [ ] Text input GUI
 - [ ] ~~Select GUI (wut)~~
 
 ## Game related stuff
