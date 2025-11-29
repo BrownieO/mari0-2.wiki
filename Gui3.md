@@ -1,10 +1,14 @@
 Gui3 is a library that allows you to create GUIs using the box model.
 
-## Setup
+## Usage
 ```lua
--- Load the Gui3 library
-Gui3 = require "lib.Gui3"
+-- Create a canvas
+self.canvas = Gui3.Canvas:new(0, 0, SCREENWIDTH, SCREENHEIGHT)
+self.canvas.gui = defaultUI
 
--- Initialize with a theme folder
-gui = Gui3:new("img/gui/default")
+-- Add stuff
+self.myMenu = Gui3.Canvas:new(0, 0, SCREENWIDTH, 14)
+self.myMenu.background = {1, 1, 1, VAR("editor").myMenuAlpha}
+
+self.canvas:addChild(self.myMenu)
 ```
