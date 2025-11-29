@@ -21,6 +21,7 @@ Reference
   * smb3
     * [movement](./movement.md)
 * Libraries
+  * [Gui3](./Gui3)
   * Physics3
     * [Tile maps](./Tile-maps)
 ---
