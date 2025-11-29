@@ -13,7 +13,7 @@ return {
     --static = true,
     --noTileCollision = true,
 
-    collisionGroup = 0,
+    --collisionGroup = 0,
     
     components = {
         ["folder.componentName"] = { key = "value" },
