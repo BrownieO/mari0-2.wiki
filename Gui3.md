@@ -6,7 +6,7 @@ Gui3 is a library that allows you to create GUIs using the box model.
 self.canvas = Gui3.Canvas:new(0, 0, SCREENWIDTH, SCREENHEIGHT)
 self.canvas.gui = defaultUI
 
--- Add stuff
+-- Add stuff to it
 self.myMenu = Gui3.Canvas:new(0, 0, SCREENWIDTH, 14)
 self.myMenu.background = {1, 1, 1, VAR("editor").myMenuAlpha}
 
