@@ -11,6 +11,9 @@ return {
     centerX = 8,
     centerY = 9,
     --static = true,
+    --noTileCollision = true,
+
+    collisionGroup = 0,
     
     components = {
         ["folder.componentName"] = { key = "value" },
