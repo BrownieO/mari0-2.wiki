@@ -16,8 +16,8 @@ It contains the filename of each actor and their tile coordinates in rational nu
 **New**: You can customize actor components.
 
 ## Properties 
-- backgroundColor: `list (sRGB 0-255)`
-- music: `string` (new!)
+- `backgroundColor`: **list (sRGB 0-255)**
+- `music`: **string** (new!)
 
 ## Full structure
 ```lua
