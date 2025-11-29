@@ -20,6 +20,9 @@ Reference
     * [palettable](./palettable.md)
   * smb3
     * [movement](./movement.md)
+* Libraries
+  * Physics3
+    * [Tiles](./Tiles.md)
 ---
 Resources
 * [Music and sound list](./sound-list.md)
