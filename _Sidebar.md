@@ -22,7 +22,7 @@ Reference
     * [movement](./movement.md)
 * Libraries
   * Physics3
-    * [Tiles](./Tiles.md)
+    * [Tiles](./Tile maps)
 ---
 Resources
 * [Music and sound list](./sound-list.md)
