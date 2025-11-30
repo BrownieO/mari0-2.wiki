@@ -6,7 +6,7 @@ The game is currently at the prototype phase. Some systems need to be created be
 * [ ] Complete level editor
 * [ ] Mappack customization
 * [ ] Parity with Super Mario Bros 1
-* [ ] Parity with Super Mario Maker 1
+* [ ] Parity with Super Mario Maker
 * [ ] Parity with Super Mario Bros 3
 * [ ] Parity with Super Mario Advance 4
 * [ ] Parity with Portal 1
@@ -17,7 +17,7 @@ The game is currently at the prototype phase. Some systems need to be created be
 * [x] Minimap
 * [x] Restrict camera to map boundaries
 * [x] Pan tool
-* [ ] The whole mappack structure thing
+* [x] The whole mappack structure thing
   * [ ] Edit map options
   * [ ] "New Map"
   * [x] Save function
