@@ -22,7 +22,7 @@ The game is currently at the prototype phase. Some systems need to be created be
   * [ ] "New Map"
   * [x] Save function
   * [x] Load function
-  * [ ] Level select UI
+  * [x] Level select UI
 * [ ] Stamp menu
   * [ ] Click stamp to select it
   * [ ] Save stamps (to where?)
