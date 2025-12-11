@@ -18,3 +18,4 @@
 - **turnsInto**: `number` Tile ID to change to when bumped
 - **breakable**: `boolean`
 - **water**: `boolean`
+- **lava**: `boolean`: kills stuff
