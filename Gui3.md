@@ -1,4 +1,4 @@
-Gui3 is a library that allows you to create GUIs using the box model.
+Gui3 allows you to create GUIs using the box model.
 
 ## Usage
 ```lua
