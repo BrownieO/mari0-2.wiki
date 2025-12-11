@@ -7,7 +7,7 @@ The lovebird debugger and the JProf profiler are supported, and are enabled in t
 Holding the plus or minus key speeds up or slows down time, respectively.
 
 `controls.lua` also includes 3 debug keybinds:
-- `Pause`: Toggle pause/play state
+- `Pause`: Freezes the frame
 - `#`: Advance frame (you can rebind it)
 - `P`: Enable Invincibility Star state (`smb3.star`)
 
