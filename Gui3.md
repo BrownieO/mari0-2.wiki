@@ -11,4 +11,6 @@ self.myMenu = Gui3.Canvas:new(0, 0, SCREENWIDTH, 14)
 self.myMenu.background = {1, 1, 1, VAR("editor").myMenuAlpha}
 
 self.canvas:addChild(self.myMenu)
+
+-- Profit
 ```
