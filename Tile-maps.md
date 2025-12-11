@@ -9,6 +9,7 @@
 - **img**: `string` custom image file (overrides tilemap sprite)
 - **delays**: `list` Animation frame timings
 - **quads**: ???
+- **invisible**: `boolean`
 
 ### Interactive Properties
 - **coin**: `boolean`
@@ -17,4 +18,3 @@
 - **turnsInto**: `number` Tile ID to change to when bumped
 - **breakable**: `boolean`
 - **water**: `boolean`
-- **invisible**: `boolean`
