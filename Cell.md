@@ -1,7 +1,11 @@
+Cell initializes layer variables and also handles the block bump animations.
+
 ## Functions
 
 ### bounce
-Sets bounceTimer to 0.
+#### Parameters (new!)
+- direction `String` The direction to bump the tile into
+Sets self.bounceTimer to 0 and updates self.direction
 
 ### draw
 Passes bounceEase() to Tile:draw() when bounceTimer is less than bounceTime.
