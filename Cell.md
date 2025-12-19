@@ -2,10 +2,10 @@
 ### draw
 Handles the bouncing animation using bounceEase()
 
-## bounceEase
+### bounceEase
 Returns the eased value at time t using a quadratic ease in-out.
 
-### Parameters
+#### Parameters
 * t `Number` A timer variable
 * b `Number` The initial value
 * d `Number` The change in value
