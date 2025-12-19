@@ -5,6 +5,7 @@ Cell initializes layer variables and also handles the block bump animations.
 ### bounce
 #### Parameters (new!)
 - direction `String` The direction to bump the tile into
+
 Sets self.bounceTimer to 0 and updates self.direction
 
 ### draw
