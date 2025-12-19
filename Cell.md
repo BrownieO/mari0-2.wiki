@@ -8,14 +8,14 @@ Cell initializes layer variables and also handles the block bump animations.
 
 Sets self.bounceTimer to 0 and updates self.direction
 
+### bounceEase
+Returns the eased value at time t using a quadratic ease in-out.
+
 ### draw
 Passes bounceEase() to Tile:draw() when bounceTimer is less than bounceTime.
 
 ### drawFrame
 Same as draw(), but calls Tile:drawFrame()
-
-### bounceEase
-Returns the eased value at time t using a quadratic ease in-out.
 
 #### Parameters
 * t `Number` A timer variable
