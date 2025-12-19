@@ -1,6 +1,10 @@
 ## Functions
+
+## bounce
+Sets bounceTimer to 0
+
 ### draw
-Handles the bouncing animation using bounceEase()
+Handles the bouncing animation using bounceEase() when bounceTimer is less than bounceTime.
 
 ### bounceEase
 Returns the eased value at time t using a quadratic ease in-out.
