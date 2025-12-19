@@ -6,7 +6,7 @@ Sets bounceTimer to 0.
 ### draw
 Passes bounceEase() to Tile:draw() when bounceTimer is less than bounceTime.
 
-## drawFrame
+### drawFrame
 Same as draw(), but calls Tile:drawFrame()
 
 ### bounceEase
