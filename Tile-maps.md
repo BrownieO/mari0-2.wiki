@@ -19,3 +19,4 @@
 - **breakable**: `boolean`
 - **water**: `boolean`
 - **lava**: `boolean`: kills stuff
+- **noteblock**: `boolean`: makes stuff bounce
