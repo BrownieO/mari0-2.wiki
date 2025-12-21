@@ -2,15 +2,13 @@
 The game is currently at the prototype phase. Some systems need to be created before adding content.
 
 ## Vision
-* [ ] Code review
+* [ ] Complete Super Mario Bros world 1
 * [ ] Complete level editor
 * [ ] Mappack customization
-* [ ] Parity with Super Mario Bros 1
-* [ ] Parity with Super Mario Maker
-* [ ] Parity with Super Mario Bros 3
-* [ ] Parity with Super Mario Advance 4
+* [ ] Parity with Super Mario games
 * [ ] Parity with Portal 1
 * [ ] Parity wity Portal 2
+* [ ] Code review
 
 ## Editor related stuff
 ### Core
