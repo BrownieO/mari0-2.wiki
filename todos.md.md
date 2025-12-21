@@ -15,12 +15,15 @@ The game is currently at the prototype phase. Some systems need to be created be
 * [x] Minimap
 * [x] Restrict camera to map boundaries
 * [x] Pan tool
+* [ ] Layers
 * [x] The whole mappack structure thing
-  * [ ] Edit map options
-  * [ ] "New Map"
   * [x] Save function
   * [x] Load function
   * [x] Level select UI
+  * [ ] Fix bugs and crashes
+  * [ ] Edit map options
+  * [ ] "New Map"
+
 * [ ] Stamp menu
   * [ ] Click stamp to select it
   * [ ] Save stamps (to where?)
