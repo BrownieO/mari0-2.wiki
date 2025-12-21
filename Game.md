@@ -1,5 +1,7 @@
 Game is a class where a game can take place independently of the editor.
 
+![Gameplay bugs](https://github.com/BrownieO/mari0-2/blob/master/other/pixel_tile_bug.png)
+
 You can call the methods of the game instance from inside any component.
 
 ## Functions
