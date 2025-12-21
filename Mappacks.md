@@ -1,1 +1,1 @@
-The new Mappacks class creates a mappack selector GUI which flags Main to load them.
+The new Mappacks class creates a mappack selector GUI. It flags Main to load the mappack.
