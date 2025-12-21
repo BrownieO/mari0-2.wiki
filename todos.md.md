@@ -39,14 +39,15 @@ The game is currently at the prototype phase. Some systems need to be created be
 - [x] Level change and respawn
 - [x] Power up/power down code
     - [x] Damage component
+    - [x] Basic collision masks (pls improve ux)
     - [x] Progression component
     - [x] Invincibility frames
     - [x] Actor transparency
-- [x] Static actors
-- [x] Collision masks (pls improve ux)
+- [x] Zero G actors
+- [ ] Static actors
 - [x] Fix camera(?)
     - [x] Vertical tracking
-- [ ] ~~Frog physics~~ Balloon Mario placeholder
+- [x] ~~Frog physics~~ Balloon Mario placeholder
 
 ### Content
 - [ ] Enemies
