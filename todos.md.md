@@ -34,14 +34,12 @@ The game is currently at the prototype phase. Some systems need to be created be
 ### Core
 - [x] Animated tiles (graphics only)
 - [x] Swim physics
+- [x] Level change and respawn
 - [x] Power up/power down code
     - [x] Damage component
     - [x] Progression component
-    - [x] Level change and respawn
     - [x] Invincibility frames
     - [x] Actor transparency
-    - [ ] Cutscenes
-    - [ ] Animations
 - [x] Static actors
 - [x] Collision masks (pls improve ux)
 - [x] Fix camera(?)
@@ -58,6 +56,8 @@ The game is currently at the prototype phase. Some systems need to be created be
     - [ ] Rails
 
 ### Aesthetic
+- [ ] Cutscenes
 - [ ] Backgrounds
 - [ ] Particles
 - [x] Sound
+- [ ] Power-up animations
