@@ -1,4 +1,4 @@
-Game is a class where the stuff happens.
+Game is a class where stuff happens.
 
 You can call the methods of the game instance from inside any component.
 
