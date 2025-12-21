@@ -1,5 +1,3 @@
-Game!
-
 ## Functions
 ### changeLevel (new!)
 Takes a level path, tries to run the level file and passes it to loadLevel()
