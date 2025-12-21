@@ -1,0 +1,1 @@
+The Editor class loads the related GUIs and tool classes.
