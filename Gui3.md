@@ -1,4 +1,4 @@
-Gui3 allows you to create GUIs and windows using the box model.
+Gui3 allows you to create windows and static GUIs using the box model.
 
 ## Usage
 ```lua
