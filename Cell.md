@@ -1,4 +1,4 @@
-Cell initializes layer variables and also handles the block bump animations.
+Cell initializes tile layer variables and also handles the block bump animations.
 
 ## Functions
 
