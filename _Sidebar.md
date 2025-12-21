@@ -20,6 +20,10 @@ Reference
     * [palettable](./palettable.md)
   * smb3
     * [movement](./movement.md)
+* [States](./States)
+  * [Game](./Game)
+  * [Editor](./Editor)
+  * [Mappacks](./Mappacks)
 * Libraries
   * [Gui3](./Gui3)
   * Physics3
