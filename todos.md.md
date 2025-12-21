@@ -46,7 +46,7 @@ The game is currently at the prototype phase. Some systems need to be created be
 - [x] Collision masks (pls improve ux)
 - [x] Fix camera(?)
     - [x] Vertical tracking
-- [ ] ~~Frog physics~~ Bleh, take Balloon Mario for now.
+- [ ] ~~Frog physics~~ Balloon Mario placeholder
 
 ### Content
 - [ ] Enemies
