@@ -1,0 +1,1 @@
+The new Mappacks state class creates a mappack selector GUI which flags Main to load them.
