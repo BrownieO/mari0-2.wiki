@@ -1,1 +1,1 @@
-The Editor class loads the related GUIs and tool classes.
+The Editor class loads the editor's GUIs and tool classes. It doesn't work without a game.
