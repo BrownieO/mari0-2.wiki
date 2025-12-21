@@ -23,7 +23,6 @@ The game is currently at the prototype phase. Some systems need to be created be
   * [ ] Fix bugs and crashes
   * [ ] Edit map options
   * [ ] "New Map"
-
 * [ ] Stamp menu
   * [ ] Click stamp to select it
   * [ ] Save stamps (to where?)
