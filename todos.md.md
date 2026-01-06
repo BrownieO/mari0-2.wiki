@@ -12,7 +12,7 @@ The game is currently at the prototype phase. Some systems need to be created be
 
 ## Editor related stuff
 ### Core
-* [x] Minimap
+* [ ] Minimap
 * [x] Restrict camera to map boundaries
 * [x] Pan tool
 * [ ] Layers
