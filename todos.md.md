@@ -20,12 +20,12 @@ The game is currently at the prototype phase. Some systems need to be created be
   * [x] Save function
   * [x] Load function
   * [x] Level select UI
-  * [ ] Fix bugs and crashes
   * [ ] Edit map options
   * [ ] "New Map"
-* [ ] Stamp menu
-  * [ ] Click stamp to select it
-  * [ ] Save stamps (to where?)
+  * [ ] Fix bugs and crashes
+* [x] Stamp menu
+  * [x] Click stamp to select it
+  * [x] Save stamps (to where?)
 
 ### Content
 - [x] Text input GUI
@@ -59,8 +59,8 @@ The game is currently at the prototype phase. Some systems need to be created be
     - [ ] Rails
 
 ### Aesthetic
-- [ ] Cutscenes
-- [ ] Backgrounds
-- [ ] Particles
 - [x] Sound
+- [x] Backgrounds
+- [ ] Cutscenes
+- [ ] Particles
 - [ ] Power-up animations
