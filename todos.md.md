@@ -24,7 +24,7 @@ The game is currently at the prototype phase. Some systems need to be created be
   * [ ] Fix bugs and crashes
 * [x] Stamp menu
   * [x] Click stamp to select it
-  * [x] Save stamps (to where?)
+  * [ ] Save stamps (to where?)
 
 ### Content
 - [x] Text input GUI
