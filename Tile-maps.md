@@ -15,7 +15,7 @@
 - **coin**: `boolean`
 - **holdsItems**: `boolean`: can be bumped to release items
 - **defaultItem**: `string`: item type to release ("coin", etc.)
-- **turnsInto**: `number` Tile ID to change to when bumped
+- **turnsInto**: `number` tile ID to change to when bumped
 - **breakable**: `boolean`
 - **water**: `boolean`
 - **lava**: `boolean`: kills stuff
