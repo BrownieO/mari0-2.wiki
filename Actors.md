@@ -11,9 +11,8 @@ return {
     centerX = 8,
     centerY = 9,
     --static = true,
-    --noTileCollision = true,
-
-    --collisionGroup = 0,
+    --collisionGroup = VAR("collisionCategories").ENEMY,
+    --collisionMask = VAR("collisionMasks").ENEMY
     
     components = {
         ["folder.componentName"] = { key = "value" },
