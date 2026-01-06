@@ -15,7 +15,6 @@ The game is currently at the prototype phase. Some systems need to be created be
 * [ ] Minimap
 * [x] Restrict camera to map boundaries
 * [x] Pan tool
-* [ ] Layers
 * [x] The whole mappack structure thing
   * [x] Save function
   * [x] Load function
@@ -45,6 +44,7 @@ The game is currently at the prototype phase. Some systems need to be created be
     - [x] Actor transparency
 - [x] Zero G actors
 - [ ] Static actors
+* [ ] Layers
 - [x] Fix camera(?)
     - [x] Vertical tracking
 - [x] ~~Frog physics~~ Balloon Mario placeholder
