@@ -44,8 +44,8 @@ The game is currently at the prototype phase. Some systems need to be created be
     - [x] Actor transparency
 - [x] Zero G actors
 - [ ] Static actors
-* [ ] Layers
-- [x] Fix camera(?)
+- [ ] Layers
+- [ ] ~~Fix camera~~(?)
     - [x] Vertical tracking
 - [x] ~~Frog physics~~ Balloon Mario placeholder
 
