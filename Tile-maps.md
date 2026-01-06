@@ -7,15 +7,15 @@
 
 ### Visual Properties
 - **img**: `string` custom image file (overrides tilemap sprite)
-- **delays**: `list` Animation frame timings
+- **delays**: `list` animation frame timings
 - **quads**: ???
 - **invisible**: `boolean`
 
 ### Interactive Properties
 - **coin**: `boolean`
 - **holdsItems**: `boolean`: can be bumped to release items
-- **defaultItem**: `string`: item type to release ("coin", etc.)
-- **turnsInto**: `number` tile ID to change to when bumped
+- **defaultItem**: `string`: entity type to release ("coin", "mushroom" etc.)
+- **turnsInto**: `number` tile ID to change into when bumped
 - **breakable**: `boolean`
 - **water**: `boolean`
 - **lava**: `boolean`: kills stuff
