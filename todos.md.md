@@ -2,7 +2,7 @@
 The game is currently at the prototype phase. Some systems need to be created before adding content.
 
 ## Vision
-* [ ] Complete Super Mario Bros world 1
+* [x] Complete Super Mario Bros world 1
 * [ ] Complete level editor
 * [ ] Mappack customization
 * [ ] Parity with Super Mario games
@@ -21,7 +21,7 @@ The game is currently at the prototype phase. Some systems need to be created be
   * [x] Level select UI
   * [ ] Edit map options
   * [ ] "New Map"
-  * [ ] Fix bugs and crashes
+  * [x] Fix crash
 * [x] Stamp menu
   * [x] Click stamp to select it
   * [ ] Save stamps (to where?)
@@ -43,7 +43,7 @@ The game is currently at the prototype phase. Some systems need to be created be
     - [x] Invincibility frames
     - [x] Actor transparency
 - [x] Zero G actors
-- [ ] Static actors
+- [x] Static actors
 - [ ] Layers
 - [ ] ~~Fix camera~~(?)
     - [x] Vertical tracking
