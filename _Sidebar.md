@@ -2,7 +2,6 @@ Welcome
 * [Home](./)
 * [Todos](./todos.md)
 * [Running the game](./Running-the-game)
-* [Using the utilities](./Using-the-utilities)
 * [Reporting issues](./Reporting-issues)
 ---
 Development info
