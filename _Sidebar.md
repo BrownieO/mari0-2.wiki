@@ -23,7 +23,7 @@ Reference
 * [States](./States)
   * [Game](./Game)
   * [Editor](./Editor)
-  * [Mappacks](./Mappacks)
+  * [Menus](./Menus)
 * Libraries
   * [Gui3](./Gui3)
   * [Physics3](./Physics3)
