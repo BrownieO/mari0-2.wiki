@@ -28,7 +28,7 @@ The game is currently at the prototype phase. Some systems need to be created be
 
 ### Content
 - [x] Text input GUI
-- [ ] Entities
+- [x] Entities
 - [ ] ~~Select GUI (wut)~~
 
 ## Game related stuff
