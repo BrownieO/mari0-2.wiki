@@ -1,22 +1,24 @@
 ## Tile Properties
 
 ### Collision Properties
-- **collision**: `list` hitbox template (i.e. cube, slope. Check variables.lua)
+- **collision**: `list` hitbox template (e.g. cube, slope. Check variables.lua)
 - **exclusiveCollision**: `number`: semi-solid collision sides (1=top, 2=right, 3=bottom, 4=left)
-- **nonPortalable**: `boolean`
 
-### Visual Properties
-- **img**: `string` custom image file (overrides tilemap sprite)
-- **delays**: `list` animation frame timings
-- **quads**: ???
-- **invisible**: `boolean`
+## Portal properties
+- **nonPortalable**: `boolean`
 
 ### Interactive Properties
 - **coin**: `boolean`
+- **breakable**: `boolean` can be bumped to break
+- **defaultItem**: `string`: entity type to release (e.g. "coin", "mushroom" etc.)
 - **holdsItems**: `boolean`: can be bumped to release items
-- **defaultItem**: `string`: entity type to release ("coin", "mushroom" etc.)
 - **turnsInto**: `number` tile ID to change into when bumped
-- **breakable**: `boolean`
-- **water**: `boolean`
 - **lava**: `boolean`: kills stuff
 - **noteblock**: `boolean`: makes stuff bounce
+- **water**: `boolean`
+
+### Visual Properties
+- **img**: `string` overrides tile image with a sprite sheet file
+- **delays**: `list` seconds per frame
+- **quads**: ???
+- **invisible**: `boolean`
