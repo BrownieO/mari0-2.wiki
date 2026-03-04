@@ -6,7 +6,9 @@ Gotchas are deliberate design choices that might confuse a developer or user.
 There are PhysObj Collision events for every direction. Note that :resolve() methods inside of them should receive a string with the **opposite** direction (see #12).
 
 ```lua
-function isHurtByContact:leftCollision(dt, actorEvent, obj2)` self:resolve("right", obj2)` end
+function isHurtByContact:leftCollision(dt, actorEvent, obj2)
+    self:resolve("right", obj2)
+end
 ```
 
 ## Save level format
