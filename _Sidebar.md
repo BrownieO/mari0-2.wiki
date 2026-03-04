@@ -8,7 +8,7 @@ Development info
 * [Gotchas](./gotchas.md)
 * [Developer Features](./Developer-features)
 ---
-Reference
+Developer reference
 * [Level Format](./Level-format)
 * [Events](./Events)
 * [Actors](./Actors)
@@ -26,11 +26,13 @@ Reference
 * Libraries
   * [Gui3](./Gui3)
   * [Physics3](./Physics3)
-    * [Cell](./Cell)
-    * [Tile maps](./Tile-maps)
+    * [Tile properties](./Tile-maps)
 ---
 Resources
 * [Music and sound list](./sound-list.md)
 * [Player physics](https://raw.githubusercontent.com/BrownieO/mari0-2/refs/heads/master/other/smb3_physics.png)
 * [Easter eggs](./easter-eggs)
+---
+How does the stuff work
+* [Cell](./Cell)
 <br>
