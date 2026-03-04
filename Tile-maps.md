@@ -4,7 +4,7 @@
 - **collision**: `list` hitbox template (e.g. cube, slope, etc. Check variables.lua)
 - **exclusiveCollision**: `number`: semi-solid collision sides (1=top, 2=right, 3=bottom, 4=left)
 
-## Portal properties
+### Portal properties
 - **nonPortalable**: `boolean`
 
 ### Interactive Properties
