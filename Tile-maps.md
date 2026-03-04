@@ -1,7 +1,7 @@
 ## Tile Properties
 
 ### Collision Properties
-- **collision**: `list` hitbox template (e.g. cube, slope. Check variables.lua)
+- **collision**: `list` hitbox template (e.g. cube, slope, etc. Check variables.lua)
 - **exclusiveCollision**: `number`: semi-solid collision sides (1=top, 2=right, 3=bottom, 4=left)
 
 ## Portal properties
@@ -9,12 +9,12 @@
 
 ### Interactive Properties
 - **coin**: `boolean`
-- **breakable**: `boolean` can be bumped to break
+- **breakable**: `boolean` can be broken by a bump
 - **defaultItem**: `string`: entity type to release (e.g. "coin", "mushroom" etc.)
 - **holdsItems**: `boolean`: can be bumped to release items
 - **turnsInto**: `number` tile ID to change into when bumped
 - **lava**: `boolean`: kills stuff
-- **noteblock**: `boolean`: makes stuff bounce
+- **noteblock**: `boolean`: makes entities bounce
 - **water**: `boolean`
 
 ### Visual Properties
