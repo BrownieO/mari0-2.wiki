@@ -1,3 +1,3 @@
-> Physics libary thing with pixel collisions, modified for Mari0 2 (to the point of having to backport it if I wanna use it somewhere else). Feel free to use it, MIT License
+Physics3 not only provides PhysObjs, but also draws them and makes the level, the portals and their particles. 
 
-(it also handles portals and their particles)
+> Physics libary thing with pixel collisions, modified for Mari0 2 (to the point of having to backport it if I wanna use it somewhere else). Feel free to use it, MIT License
