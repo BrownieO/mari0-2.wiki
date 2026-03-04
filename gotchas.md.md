@@ -30,7 +30,7 @@ Cache gets cleared while a map loads. Reading nil cache crashes the game (see [#
 Duplicate components overwrite themselves(!)
 
 ## User generated content
-If you make a mistake while creating the following content, the game will crash (see [#9](https://github.com/BrownieO/mari0-2/issues/9) and [Easter eggs](../easter-eggs)):
+If you make a mistake while creating the following content, the game will intentionally crash to tell you:
 - Levels
 - Player animation components
 - Stamps
