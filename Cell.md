@@ -1,3 +1,5 @@
+> This article sucks. It doesn't explain the role this module plays on the library nor its interactions.
+
 Cell initializes tile layer variables and also handles the block bump animations.
 
 ## Functions
