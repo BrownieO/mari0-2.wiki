@@ -1,7 +1,7 @@
 # SMB3 music and sound list
 
 ## Software I use
-- Player: NSFPplay 2.5 English
+- Player: NSFPlay 2.5 English
 - Exporter: Famistudio.
 - Bitrate: 192 kbps for music, 128 kbps for sounds
     - Brotip: Use the "export intro separately" feature to avoid clicks.
@@ -39,36 +39,36 @@
 27. Goal
 28. Bowser fall
 29. Koopaling defeat
-30. Boom-boom defeat
+30. Fortress Boom Boom defeat
 31. Game over
 32. Lost life (death)
 
 ## Sounds
-33. Minigame incorrect buzzer
-34. Minigame correct sting
+33. Incorrect buzzer
+34. Correct sting
 35. Inventory
 36. Enter level
 37. Map cursor beep
 38. Enter new map
 39. Pause
 40. Small Mario jump
-41. Shoot fireball
+41. Fireball shoot
 42. Pipe/Power down (pipe/shrink)
-43. Kick shell
+43. Kick shell (knock)
 44. Stomp goomba
-45. Bump block
-46. Big mario jump
+45. Bump block (block)
+46. Big Mario jump
 47. Obtain Super Leaf/transform
 48. 1-up
 49. Obtain Power-Up (mushroom-eat)
 50. Minigame cursor
 51. Explosion
 52. Vine beanstalk
-53. Item appears/sprouts from block
+53. Item appears/sprouts (mushroom-appear)
 54. Coin
 55. Skid/slide
 56. Map bro moves
 57. Ship departs
 58. Boomerang
-59. Flame
-60. Brick break
+59. Fire
+60. Block break
