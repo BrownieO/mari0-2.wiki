@@ -2,6 +2,8 @@
 
 Gotchas are deliberate design choices that might confuse a developer or user.
 
+TODO: Remember the reverse vertical direction of Physics3, forgetting to parent GUIs and maybe that all tiles of a kind get replaced
+
 ## Collisions
 There are PhysObj Collision events for every direction. Note that :resolve() methods inside of them should receive a string with the **opposite** direction (see #12).
 
