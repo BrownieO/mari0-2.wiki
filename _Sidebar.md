@@ -8,7 +8,7 @@ Development info
 * [Gotchas](./gotchas.md)
 * [Developer Features](./Developer-features)
 ---
-Developer reference
+Categorical overviews
 * [Level Format](./Level-format)
 * [Events](./Events)
 * [Actors](./Actors)
@@ -33,6 +33,6 @@ Resources
 * [Player physics](https://raw.githubusercontent.com/BrownieO/mari0-2/refs/heads/master/other/smb3_physics.png)
 * [Easter eggs](./easter-eggs)
 ---
-How does the stuff work
+API docs that should be migrated
 * [Cell](./Cell)
 <br>
