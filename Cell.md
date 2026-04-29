@@ -1,4 +1,4 @@
-> This article sucks. It doesn't explain what's the role of this module on the library nor its interactions.
+> This article sucks. It doesn't explain what's the role of this module on the library nor its interactions It should probably be replaced by automatic documentation.
 
 Cell initializes tile layer variables and also handles the block bump animations.
 
