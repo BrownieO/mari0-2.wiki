@@ -30,8 +30,8 @@ Cache gets cleared while a map loads. Reading nil cache crashes the game (see [#
 Duplicate components overwrite themselves(!)
 
 ## User generated content
-If you make a mistake while creating the following content, the game will intentionally crash to tell you:
+The game will intentionally crash when mistakes are found on the following content:
 - Levels
-- Player animation components
+- Player animations
 - Stamps
 - Tilesets
