@@ -32,7 +32,4 @@ Resources
 * [Music and sound list](./sound-list.md)
 * [Player physics](https://raw.githubusercontent.com/BrownieO/mari0-2/refs/heads/master/other/smb3_physics.png)
 * [Easter eggs](./easter-eggs)
----
-API docs that should be migrated
-* [Cell](./Cell)
 <br>
