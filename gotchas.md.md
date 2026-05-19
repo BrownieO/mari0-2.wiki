@@ -2,9 +2,10 @@
 
 Gotchas are deliberate design choices that might confuse a developer or user.
 
-TODO: Remember the reverse vertical direction of Physics3, forgetting to parent GUIs and maybe that all tiles of a kind get replaced
+TODO: Forgetting to parent GUIs and maybe that all tiles of a kind get replaced
 
 ## Collisions
+### Events
 There are PhysObj Collision events for every direction. Note that :resolve() methods inside of them should receive a string with the **opposite** direction (see #12).
 
 ```lua
@@ -12,6 +13,9 @@ function isHurtByContact:leftCollision(dt, actorEvent, obj2)
     self:resolve("right", obj2)
 end
 ```
+
+### ColCheck
+PhysObj:topColCheck() and PhysObj:bottomColCheck() have the same comparison sign, and changing it breaks physics.
 
 ## Save level format
 The save formatter doesn't support line breaks right now.
