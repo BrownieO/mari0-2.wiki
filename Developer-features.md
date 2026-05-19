@@ -1,4 +1,4 @@
-The `environment.lua` file enables the bulk of debug features. You should have your personal file by duplicating and renaming the `environment.template.lua` from root.
+The `environment.lua` file enables the bulk of debug features. It also allows you to override the variables of variables.lua! You should have your personal file for testing by duplicating and renaming the `environment.template.lua` from root.
 
 The `cheats.lua` file enables two more features: "tumble" and infinite P-Meter.
 
