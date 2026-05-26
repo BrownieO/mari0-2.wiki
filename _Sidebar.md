@@ -4,11 +4,11 @@ Welcome
 * [Running the game](./Running-the-game)
 * [Reporting issues](./Reporting-issues)
 ---
-Development info
+Advice for developers
 * [Gotchas](./gotchas.md)
 * [Developer Features](./Developer-features)
 ---
-Categorical overviews
+Overviews of elements
 * [Level Format](./Level-format)
 * [Events](./Events)
 * [Actors](./Actors)
