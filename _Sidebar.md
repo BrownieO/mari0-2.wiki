@@ -9,7 +9,7 @@ Advice for developers
 * [Gotchas](./gotchas.md)
 * [Developer Features](./Developer-features)
 ---
-Overviews of elements
+Stuff you'll use to do stuff
 * [Level Format](./Level-format)
 * [Events](./Events)
 * [Actors](./Actors)
