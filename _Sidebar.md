@@ -9,7 +9,7 @@ Advice for developers
 * [Gotchas](./gotchas.md)
 * [Developer Features](./Developer-features)
 ---
-Stuff you'll use to do stuff
+What you'll use
 * [Level Format](./Level-format)
 * [Events](./Events)
 * [Actors](./Actors)
@@ -29,7 +29,7 @@ Stuff you'll use to do stuff
   * [Physics3](./Physics3)
     * [Tile properties](./Tile-maps)
 ---
-In-depth workings
+How it works and why
 - TODO
 ---
 Resources
