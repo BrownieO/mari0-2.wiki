@@ -5,7 +5,7 @@ You can load multiple tilesets per level. Also, you can assign a custom ID (look
 
 ## Layers
 - Each layer is a Lua array of tile lookups
-- The layers result in a level rotated 90° clockwise and flipped horizontally.
+- In the file, the layers look transposed i.e. rotated 90° clockwise and flipped horizontally.
 - **The offset and movement feature is currently broken**
 
 ## Entities
