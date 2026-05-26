@@ -1,4 +1,4 @@
-Levels are Lua files with tables for tile layers, entities and properties.
+Levels are described in Lua files with tables for tile layers, entities and properties.
 
 ## Tilemaps
 You can load multiple tilesets per level. Also, you can assign a custom ID (lookup) to each tile on a per-level basis.
