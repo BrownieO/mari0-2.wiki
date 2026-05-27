@@ -1,2 +1,4 @@
 In Maurice's repo, the interaction between Mario and a koopa is handled as follows:
 * The koopa has data-only components hurtsByContact, stompable and kickable, and the active component truffleShuffle which reacts to the kick event
+* Mario has the active counterparts of those components: isHurtByContact, stomps and kicks
+* Mario merely sends events to the koopa but reacts by himself to it
