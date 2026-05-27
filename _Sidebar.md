@@ -29,8 +29,10 @@ What you'll use
   * Physics3
     * [Tile properties](./Tile-maps)
 ---
-How it works and why
+How it works
 - [Physics3](./Physics3)
+---
+Discussion
 - [Player vs. enemies](./Player-vs-enemies.md)
 ---
 Resources
