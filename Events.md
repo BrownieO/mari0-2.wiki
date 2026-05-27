@@ -1,4 +1,4 @@
-Events are the communication method used between components within an actor, two actors, systems and LÖVE.
+Events are the communication method used between components within an actor, two different actors, game systems and LÖVE.
 
 In systemic programming, it is bad practice to perform actions directly on other objects.
 Instead, here an object only needs to send a message. Then, the receiving object acts by itself.
