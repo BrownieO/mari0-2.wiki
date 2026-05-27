@@ -1,5 +1,6 @@
 ## Problem
 The player and enemies need to react differently to different damage types. Examples:
+
 **Bowser**
 1. Instakill: collapse and trigger victory
 2. Inmolation: sink and trigger victory
