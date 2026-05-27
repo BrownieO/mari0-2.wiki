@@ -25,7 +25,7 @@ What you'll use
   * [Editor](./Editor)
   * [Menus](./Menus)
 * Libraries
-  * [Gui3 reference](./Gui3-reference)
+  * [Gui3](./Gui3-reference)
   * Physics3
     * [Tile properties](./Tile-maps)
 ---
