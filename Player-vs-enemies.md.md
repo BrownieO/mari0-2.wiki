@@ -1,1 +1,2 @@
-In Maurice's repo, player vs. enemy interactions are handled as follows:
+In Maurice's repo, the interaction between Mario and a koopa is handled as follows:
+* The koopa has data-only components hurtsByContact, stompable and kickable, and the active component truffleShuffle which reacts to the kick event
