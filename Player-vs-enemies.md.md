@@ -31,7 +31,7 @@ In Maurice's repo, the interaction between Mario and a koopa is handled as follo
 #### Solutions
 * Delete the duplicate stomp block and listen to both kicked and getStomped events inside truffleShuffle
 
-### Brownie's additions
+### Brownie's first additions
 - New getHurt event triggered by isHurtByContact and other components
 - New getKilled event triggered by new isKilledByLava and lucky star
 - New is X on hurt components
