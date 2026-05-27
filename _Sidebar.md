@@ -25,12 +25,12 @@ What you'll use
   * [Editor](./Editor)
   * [Menus](./Menus)
 * Libraries
-  * [Gui3](./Gui3)
-  * [Physics3](./Physics3)
+  * [Gui3 reference](./Gui3-reference)
+  * Physics3
     * [Tile properties](./Tile-maps)
 ---
 How it works and why
-- TODO
+- [Physics3](./Physics3)
 ---
 Resources
 * [Music and sound list](./sound-list.md)
