@@ -26,6 +26,14 @@ In Maurice's repo, the interaction between Mario and a koopa is handled as follo
 #### Drawbacks
 * The stomps and kicks components are duplicates. This separates the development effort.
 #### Solutions
-* Delete the duplicate stomp block and listen to both kick and stomp events inside truffleShuffle
+* Delete the duplicate stomp block and listen to both kicked and getStomped events inside truffleShuffle
 
 ### Brownie's additions
+- New getHurt event triggered by isHurtByContact and other components
+- New getKilled event triggered by new isKilledByLava and lucky star
+- New is X on hurt components
+- New losesLifeOn component
+- New enemyHealth component which also handles getKilled
+
+### Drawbacks
+* This system is made ad-hoc, inconsistent and not scalable
