@@ -1,7 +1,7 @@
-Events are the communication method used between components, systems and LÖVE.
+Events are the communication method used between components within an actor, two actors, systems and LÖVE.
 
 In systemic programming, it is bad practice to perform actions directly on other objects.
-Instead, here an object only needs to send a message. Then, the receiving objects act by themselves.
+Instead, here an object only needs to send a message. Then, the receiving object acts by itself.
 
 The `dt` and `actorEvent` parameters aren't mandatory. You can include the dt only or both parameters.
 
