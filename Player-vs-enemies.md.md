@@ -1,3 +1,6 @@
+## Purpose
+This page will review previous strategies to deal with entity interactions and then derive solutions
+
 ## Problem
 The player and enemies need to react differently to different damage types. Examples:
 
