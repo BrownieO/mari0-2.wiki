@@ -31,6 +31,7 @@ What you'll use
 ---
 How it works and why
 - [Physics3](./Physics3)
+- [Player VS enemies](./Player-vs-enemies.md)
 ---
 Resources
 * [Music and sound list](./sound-list.md)
