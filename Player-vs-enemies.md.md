@@ -1,5 +1,5 @@
 ## Purpose
-This page will review previous strategies to deal with entity interactions and then derive solutions
+This page will review previous strategies to deal with entity interactions and then derive a complete solution
 
 ## Problem
 The player and enemies need to react differently to different damage types. Examples:
@@ -16,7 +16,7 @@ The player and enemies need to react differently to different damage types. Exam
 3. Hurt: lose health, die if zero health
 4. Kick and stomp: nothing
 
-## Different strategies
+## Previous strategies
 ### Maurice's original
 In Maurice's repo, the interaction between Mario and a koopa is handled as follows:
 * The koopa has data-only components hurtsByContact, stompable and kickable, and the active component truffleShuffle which reacts to the kick event
