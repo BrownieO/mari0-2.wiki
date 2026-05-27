@@ -2,4 +2,15 @@ Physics3 not only provides PhysObjs, but also draws them and makes the level, th
 
 > Physics libary thing with pixel collisions, modified for Mari0 2 (to the point of having to backport it if I wanna use it somewhere else). Feel free to use it, MIT License
 
-![Physics3 diagram](https://github.com/BrownieO/mari0-2/blob/master/other/Physics3.jpg)
+## Structure
+<figure role="group">
+<img src="https://github.com/BrownieO/mari0-2/blob/master/other/Physics3.jpg" alt="Physics3 diagram">
+<figcaption>
+<p><b>Reference</b></p>
+<ul>
+  <li>Solid: Requires</li>
+  <li>Dashed: Creates instance</li>
+  <li>Dotted: Reads data</li>
+</ul>
+</figcaption>
+</figure>
