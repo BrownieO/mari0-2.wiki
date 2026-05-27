@@ -39,7 +39,8 @@ In Maurice's repo, the interaction between Mario and a koopa shell is handled as
 - New enemyHealth component which also handles getKilled
 
 ### Drawbacks
-* This system is made ad-hoc, inconsistent and not scalable
+* This system was made ad-hoc, is inconsistent and not scalable
+* The getHurt event is too broad
 
 ## Useful elements
 The elements needed are all implemented. The only thing needed is a proper usage of them. These are:
