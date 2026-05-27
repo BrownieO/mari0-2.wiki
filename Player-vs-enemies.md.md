@@ -40,3 +40,10 @@ In Maurice's repo, the interaction between Mario and a koopa is handled as follo
 
 ### Drawbacks
 * This system is made ad-hoc, inconsistent and not scalable
+
+## Useful elements
+The elements needed are all implemented. The only thing needed is a proper usage of them. These are:
+- Tag components
+- Active components
+- Damage events
+- Component parameters to specify cause and effect (found in transform)
