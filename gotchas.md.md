@@ -21,7 +21,7 @@ PhysObj:topColCheck() and PhysObj:bottomColCheck() have the same comparison sign
 The save formatter doesn't support line breaks right now.
 
 ## Units
-The game accepts dimensions in blocks per second. To use the values in the physics guide, multiply them by 16*60.
+The game accepts dimensions in pixels per second. To use the values in the physics guide, multiply them by 16*60.
 To specify a jump height in pixels, use getRequiredHeight(+pixels, gravity) 
 
 ---
