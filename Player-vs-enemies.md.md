@@ -1,7 +1,7 @@
 ## Purpose
 This page will review previous strategies to deal with entity interactions and then derive a complete solution
 
-## Problem
+# Problem
 The player and enemies need to react differently to different damage types. Examples:
 
 **Bowser**
@@ -48,3 +48,8 @@ The elements needed are all implemented. The only thing needed is a proper usage
 - Active components
 - Damage events
 - Component parameters to specify cause and effect (found in transform)
+
+# Proposal
+- Separate each damage behavior into its own component
+- Each one accepts a table of events which trigger the behavior
+- How to provide defaults?
