@@ -1,4 +1,4 @@
-## Purpose
+# Purpose
 This page will review previous strategies to deal with entity interactions and then derive a complete solution
 
 # Problem
