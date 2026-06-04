@@ -4,15 +4,15 @@ The game is currently at the prototype phase. Some systems need to be created be
 ## Vision
 * [x] Complete Super Mario Bros world 1
 * [ ] Complete level editor
-* [ ] Mappack customization
 * [ ] Parity with Super Mario games
 * [ ] Parity with Portal 1
 * [ ] Parity wity Portal 2
+* [ ] Mappack customization
 * [ ] Code review
 
 ## Editor related stuff
 ### Core
-* [ ] Minimap
+* [x] Minimap
 * [x] Restrict camera to map boundaries
 * [x] Pan tool
 * [x] The whole mappack structure thing
