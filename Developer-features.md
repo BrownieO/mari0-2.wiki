@@ -31,7 +31,7 @@ You don't need to download the JProf viewer; it is included in the game's lib fo
 2. Execute JProf with LÖVE
 `love <pathToJprofFolder> mari0_2 <pathToJprofFile>`
 3. The JProf viewer will appear. Below is a time vs. lag graph and above is a time vs. process graph.
-4. Drag your cursor on a laggy zone and above it will show what is lagging
+4. Drag your cursor on a laggy time below and it will show what is lagging above
 
 
 
