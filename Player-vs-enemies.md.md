@@ -52,4 +52,18 @@ The elements needed are all implemented. The only thing needed is a proper usage
 # Proposal
 - Separate each damage behavior into its own component
 - Each one accepts a table of events which trigger the behavior
+- Investigate actor deletion and expose silent deletion separate from collapsing
 - How to provide defaults?
+
+## Proposed damage types
+- projectile
+- projectileStrong
+- iceBall
+- invincibility
+- bump
+- laser
+- lava
+- poison
+- shoe
+- yoshi
+- pow
