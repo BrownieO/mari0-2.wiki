@@ -28,7 +28,7 @@ The lovebird debugger and the JProf profiler are supported, and are enabled in t
 ### Analyzing files
 You don't need to download the JProf viewer; it is included in the game's lib folder.
 1. Open a terminal
-2. Execute JProf with LÖVE
+2. Execute JProf with LÖVE:
 `love <pathToJprofFolder> mari0_2 <pathToJprofFile>`
 3. The JProf viewer will appear. Below is a time vs. lag graph and above is a time vs. process graph.
 4. Drag your cursor on a laggy time below and it will show what is lagging above
