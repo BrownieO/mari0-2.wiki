@@ -20,7 +20,7 @@ The lovebird debugger and the JProf profiler are supported, and are enabled in t
 ### Generating files
 1. In your environment.lua, set jprof to true
 2. Open the game
-3. Do the stuff you want to profile
+3. Do the stuff you want to analyze
 4. Hit close
 5. Wait for the window to close
 6. A file named "lastrun.prof" will be generated in your user directory (%appdata%, Application Support, etc.)
