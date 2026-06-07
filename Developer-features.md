@@ -23,7 +23,7 @@ The lovebird debugger and the JProf profiler are supported, and are enabled in t
 3. Do the stuff you want to analyze
 4. Hit close
 5. Wait for the window to close
-6. A file named "lastrun.prof" will be generated in your user directory (%appdata%, Application Support, etc.)
+6. A file named "lastrun.prof" will be generated in the mari0_2 folder of your LÖVE user directory (%appdata%, Application Support, etc.)
 
 ### Analyzing files
 You don't need to download the JProf viewer; it is included in the game's lib folder.
