@@ -30,7 +30,7 @@ You don't need to download JProf; it is included in the game's lib folder.
 1. Open a terminal
 2. Execute JProf with LÖVE
 `love <pathToJprofFolder> mari0_2 <pathToJprofFile>`
-3. The JProf viewer will appear. Below is a time VS lag graph and above is a time VS process graph.
+3. The JProf viewer will appear. Below is a time vs. lag graph and above is a time vs. process graph.
 4. Drag your cursor on a laggy zone and above it will show what is lagging
 
 
