@@ -1,4 +1,3 @@
-# Purpose
 This page will review previous strategies to deal with entity interactions and then derive a complete solution
 
 # Problem
@@ -27,9 +26,9 @@ In Maurice's repo, the interaction between Mario and a koopa shell is handled as
 * Components are independent
 * Mix-and-match possible
 #### Drawbacks
-* The stomps and kicks components are duplicates. This separates the development effort.
+* The stomps and kicks components have duplicate logic. This separates the development effort.
 #### Solutions
-* Delete the duplicate stomp block and listen to both kicked and getStomped events inside truffleShuffle
+- [x] Refactor stomps component
 
 ### Brownie's first additions
 - New getHurt event triggered by isHurtByContact and other components
@@ -48,6 +47,8 @@ The elements needed are all implemented. The only thing needed is a proper usage
 - Active components
 - Damage events
 - Component parameters to specify cause and effect (found in transform)
+
+***
 
 # Proposal 1
 ## Backend
@@ -166,4 +167,3 @@ return = {
 	}
 }
 ```
-
