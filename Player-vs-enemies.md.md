@@ -58,3 +58,109 @@ An Excel sheet is made to find the most common effects of each event and the res
 ## Potential improvements
 - Make players fire the events to themselves and only leave a tag table to enemies (what about obstacles such as skewers?)
 
+## Examples of actor templates (defaults are not calculated yet)
+### Chargin Chuck
+```lua
+return = {
+	name = "Chargin Chuck",
+	components = {
+		["misc.eventOnContact"] = {event = "playerHurt"},
+		["misc.stompable"] = {
+			hurt = true,
+		},
+		["misc.enemyHealth"] = {health = 3}
+		["misc.isHurt"] = {
+			on = {
+				-- Common
+				"hurt",
+				"icicle",
+				"explosion",
+				
+				-- Enemy only
+				"enemyHurt",
+				"playerProjectile",
+				"playerProjectileStrong",
+				"subconProjectile",
+				"spinJump",
+			}
+		},
+		["misc.collapses"] = {
+			on = {
+				-- Common
+				"kill",
+				"shell",
+				"grabProjectile",
+				"crush",
+				"laser",
+				"energyBall",
+				
+				-- Enemy only
+				"enemyKill",
+				"noHealth",
+				"invincibility",
+				"luckyStar",
+				"statue",
+				"shoe",
+				"pow",
+				"groundPound",
+				"shellPlayer",
+			}
+		},
+		["misc.sinksOnLava"] = {},
+		["misc.transformsOnMagic"] = {},
+		["misc.enemyFrozen"] = {},
+		--[[ Example of events that do nothing:
+				{
+					"playerHurt",
+					"playerKill",
+					"playerDisappear",
+					"slide",
+					"yoshiTongue"
+				}
+		-]]
+	}
+}
+```
+
+### Player
+```lua
+return = {
+	name = "Super player",
+	components = {
+		["misc.stomps"] = {},
+		["misc.shrinksWhenHurt"] = {},
+		["misc.isHurt"] = {
+			on = {
+				-- Common
+				"hurt",
+				"icicle",
+				"explosion",
+				"shell",
+				"grabProjectile",
+				"laser",
+				"energyBall",
+				
+				-- Player only
+				"playerHurt",
+				"magic",
+				"poison",
+			}
+		},
+		["misc.losesLife"] = {
+			on = {
+				-- Common
+				"kill",
+				"crush",
+				
+				-- Player only
+				"playerKill",
+			}
+		},
+		["misc.playerDisappears"] = {},
+		["misc.burnsButtOnLava"] = {},
+		["misc.playerFrozen"] = {},
+		["misc.isStunnedByShockwave"] = {}
+	}
+}
+```
+
