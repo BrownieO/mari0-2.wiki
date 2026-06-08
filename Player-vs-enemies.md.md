@@ -49,21 +49,12 @@ The elements needed are all implemented. The only thing needed is a proper usage
 - Damage events
 - Component parameters to specify cause and effect (found in transform)
 
-# Proposal
-- Separate each damage behavior into its own component
-- Each one accepts a table of events which trigger the behavior
-- Investigate actor deletion and expose silent deletion separate from collapsing
-- How to provide defaults?
+# Proposal 1
+## Backend
+Entities and systems don't know each other. Components simply fire events on certain cases, e.g. fire a "hurtPlayer" event on contact.
+Receiving components handle the effect of each event. E.g. Mario collapses with a "crush" event or Bowser loses life with a "playerProjectile" event.
+## Frontend
+An Excel sheet is made to find the most common effects of each event and the results are used to make the defaults of the acting components (with metatables?).
+## Potential improvements
+- Make players fire the events to themselves and only leave a tag table to enemies (what about obstacles such as skewers?)
 
-## Proposed damage types
-- projectile
-- projectileStrong
-- iceBall
-- invincibility
-- bump
-- laser
-- lava
-- poison
-- shoe
-- yoshi
-- pow
