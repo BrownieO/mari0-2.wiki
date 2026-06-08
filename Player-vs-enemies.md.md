@@ -59,7 +59,7 @@ An Excel sheet is made to find the most common effects of each event and the res
 - Make players fire the events to themselves and only leave a tag table to enemies (what about obstacles such as skewers?)
 
 ## Examples of damage events
-![enemies have the most events because of all the player movements. players could only react to hurt, player hurt and player kill](https://github.com/BrownieO/mari0-2/blob/master/img/damage%20payouts%202.png?raw=true)
+![enemies have the most events because of all the items and player movements. players could only react to hurt, player hurt and player kill](https://github.com/BrownieO/mari0-2/blob/master/img/damage%20payouts%202.png?raw=true)
 
 ## Examples of actor templates (defaults are not calculated yet)
 ### Chargin Chuck
