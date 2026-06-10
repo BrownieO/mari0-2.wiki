@@ -13,7 +13,6 @@ Holding the plus or minus key speeds up or slows down time, respectively.
 Finally, the level editor contains a debug window. For now, it only features an instant power-up giver.
 
 # Tool support
-The lovebird debugger and the JProf profiler are supported, and are enabled in the `environment.lua` file.
 
 ## How to analyze performance with JProf
 
