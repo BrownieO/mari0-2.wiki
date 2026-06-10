@@ -29,8 +29,8 @@ You don't need to download the JProf viewer; it is included in the game's lib fo
 1. Open a terminal
 2. Execute JProf with LÖVE:
 `love <pathToJprofFolder> mari0_2 <pathToJprofFile>`
-3. The JProf viewer will appear. Below is a time vs. lag graph and above is a time vs. process graph.
-4. Click and drag below to view the processes on each instant. Shift + click to view a period average.
+3. The JProf viewer will appear. It is divided on a time vs. lag graph below and a time vs. process graph above.
+4. Click and drag below to view the processes taking place on each instant. Shift + drag to view a period average.
 
 
 
