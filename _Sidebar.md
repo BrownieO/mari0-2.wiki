@@ -28,6 +28,7 @@ What you'll use
   * [Gui3](./Gui3-reference)
   * Physics3
     * [Tile properties](./Tile-maps)
+    * [Collision masks](./Collision-masks)
 ---
 How it works
 - [Physics3](./Physics3)
