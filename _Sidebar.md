@@ -38,6 +38,7 @@ Discussion
 ---
 Resources
 * [Music and sound list](./sound-list.md)
+* [SMB2 USA music list](./sound-list2.md)
 * [Player physics](https://raw.githubusercontent.com/BrownieO/mari0-2/refs/heads/master/other/smb3_physics.png)
 * [Easter eggs](./easter-eggs)
 <br>
