@@ -23,7 +23,7 @@ The save formatter doesn't support line breaks right now.
 ## Units
 * The game now accepts dimensions in **pixels per second**. To use the values in the physics guide, multiply them by 16*60.
 * To specify a jump height in pixels, use getRequiredHeight(+pixels, gravity) 
-* Fun fact: 1 Mario tile = 32 Hammer units = 81.28 cm. 
+* 1 Mario tile = 32 Hammer units = 81.28 cm. 
 * 800 hu/s² ≈ 9.8 m/s²
 
 ---
