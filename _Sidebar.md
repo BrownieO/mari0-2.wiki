@@ -35,6 +35,7 @@ How it works
 ---
 Discussion
 - [Player vs. enemies](./Player-vs-enemies.md)
+- [About the font](./Font-about.md)
 ---
 Resources
 * [Music and sound list](./sound-list.md)
