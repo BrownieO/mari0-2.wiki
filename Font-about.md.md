@@ -19,6 +19,7 @@ The three fonts were combined into one for this project. TODO: un-squish the gly
 ### With sprite fonts
 - Outlines are included on the sprites. That leads to...
 - Worse variabe width
+- No kerning
 - No ligatures (no Arabic)
 - Good for the HUD
 
