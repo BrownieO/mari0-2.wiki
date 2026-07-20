@@ -9,7 +9,7 @@ Super Mario Advance 4 for the GBA supports 4 more European languages and thus ha
 - Both fonts also have new lowercase glyphs.
 
 ## Decision
-The three fonts were combined into one for this project.
+The three fonts were combined into one for this project. TODO: un-squish the glyphs with diacritics once the hardcoded height is fixed
 
 ## Problems
 ### With sprite fonts
