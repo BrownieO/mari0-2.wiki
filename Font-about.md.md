@@ -2,7 +2,7 @@ Adding UTF-8 support to text boxes enabled the users to type any characters. Ren
 
 ## Font requirements
 - 8x8 pixel cap size to emulate NES sprite size. Monospace isn't necessary since SMA4.
-- Vertical strokes wider than a pixel, due to CRT TV smoothing. Again, not necessary since the Game Boy screens appeared
+- Vertical strokes 2 pixels thick show as 1 pixel thick on CRT TVs. Again, that was solved by the Game Boy screens
 
 ## Official font
 Super Mario Bros 3 for the NES has sprites for the full English alphabet.
