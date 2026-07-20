@@ -24,4 +24,4 @@ The three fonts were combined into one for this project.
 
 ### Other
 - TODO: Fix the hardcoded font height
-- TODO: Commission japanese font. There are too little glyphs on the Japanese SMA4 title screen, I don't know Japanese and I have found no similar font.
+- TODO: Commission Japanese font. There are too little glyphs on the Japanese SMA4 title screen, I don't know Japanese and I have found no similar font.
