@@ -17,7 +17,7 @@ The three fonts were combined into one for this project.
 - No ligatures (no Arabic)
 
 ### With vector fonts
-- Need for outline shader
+- Need outline shader
 - Worse performance
 
 ### Other
