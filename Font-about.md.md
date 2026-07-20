@@ -15,10 +15,12 @@ The three fonts were combined into one for this project.
 ### With sprite fonts
 - Worse variabe width
 - No ligatures (no Arabic)
+- Good for the HUD
 
 ### With vector fonts
 - Need outline shader
 - Worse performance
+- Good for everything that isn't the HUD
 
 ### Other
 - TODO: Fix the hardcoded font height
