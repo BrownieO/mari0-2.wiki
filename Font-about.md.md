@@ -54,6 +54,10 @@ The three fonts were combined into one for this project in this priority:
 2. NES font
 3. New GBA font
 
+And I made the following decisions:
+- Uppercase N and M
+- b, d, p and q equal to d
+
 TODO: un-squish the glyphs with diacritics once the hardcoded height is fixed
 
 ## Problems
