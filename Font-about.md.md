@@ -4,13 +4,18 @@ Adding UTF-8 support to text boxes enabled the users to type any characters. Ren
 - 8x8 pixel cap size to emulate NES sprite size. Monospace isn't necessary since SMA4.
 - Vertical strokes 2 pixels thick show as 1 pixel thick on CRT TVs. Again, that was solved by the Game Boy screens
 
-## Official font
+## Official fonts
 Super Mario Bros 3 for the NES has sprites for the full English alphabet.
+![All the glyphs](https://github.com/BrownieO/mari0-2/blob/master/other/mario%20credits%20font.png)
 
 Super Mario Advance 4 for the GBA supports 4 more European languages and thus has 2 fonts:
 - A completely new font with all of the necessary European diacritics
 - The old font in the form of hardcoded sprites of text blocks with small differences, variable width, ascenders and descenders.
 - Both fonts also have new lowercase glyphs.
+![All the glyphs of the old updated font](https://github.com/BrownieO/mari0-2/blob/master/other/mario%20advance%20font%202.png)
+![All the glyphs of the new font](https://github.com/BrownieO/mari0-2/blob/master/other/mario%20advance%20font.png?)
+
+### Characteristics
 
 ## Decision
 The three fonts were combined into one for this project. TODO: un-squish the glyphs with diacritics once the hardcoded height is fixed
