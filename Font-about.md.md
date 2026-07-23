@@ -56,7 +56,7 @@ The three fonts were combined into one for this project in this priority:
 
 And I made the following decisions:
 - Uppercase N and M
-- b, d, p and q equal to d
+- b, d, p and q width and x-height match the other glyphs
 
 TODO: un-squish the glyphs with diacritics once the hardcoded height is fixed
 
