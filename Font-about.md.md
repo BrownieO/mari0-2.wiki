@@ -18,6 +18,8 @@ Super Mario Advance 4 for the GBA supports 4 more European languages and thus ha
 ![All the glyphs of the new font](https://github.com/BrownieO/mari0-2/blob/master/other/mario%20advance%20font.png?)
 
 ### Characteristics
+
+#### NES vs GBA
 | Glyph | NES | GBA |
 | --- | --- | --- |
 | C | Asymmetric outline | Symmetric outline |
@@ -26,6 +28,16 @@ Super Mario Advance 4 for the GBA supports 4 more European languages and thus ha
 | S | Thick base | Thick center |
 | W | Thick right | Thick left
 | Y | Straight arms | Diagonal arms |
+
+#### GBA old vs new
+| Glyph | Old | New |
+| --- | --- | --- |
+| a | Straight with tail | Diagonal without tail |
+| b | Straight center | Curved center |
+| h | Straight center | Curved center |
+| n | Straight shoulder | Curved shoulder |
+| q | Straight center. Narrow bowl | Curver shoulder. Wide bowl |
+| w | Straight arms. Thick left | Diagonal arms. Equal thickness |
 
 
 ## Decision
