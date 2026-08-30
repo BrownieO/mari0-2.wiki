@@ -34,7 +34,6 @@ How it works
 - [Physics3](./Physics3)
 ---
 Discussion
-- [Player vs. enemies](./Player-vs-enemies.md)
 - [About the font](./Font-about.md)
 ---
 Resources
