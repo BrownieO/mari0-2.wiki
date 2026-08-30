@@ -27,7 +27,7 @@ Super Mario Advance 4 for the GBA supports 4 more European languages and thus ha
 | W | Thick right | Thick left
 | Y | Straight arms | Diagonal arms |
 
-#### GBA old vs new
+#### NES/GBA old vs GBA new
 | Glyph | Old | New |
 | --- | --- | --- |
 | A | Symmetric | Left slant |
