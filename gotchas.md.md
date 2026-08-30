@@ -2,7 +2,7 @@
 
 Gotchas are deliberate design choices that might confuse a developer or user.
 
-> TODO: Forgetting to parent GUIs and maybe that all tiles of a kind get replaced
+> TODO: Document forgetting to parent GUIs and maybe that all tiles of the same ID can get replaced
 
 ## Collisions
 ### Events
@@ -18,7 +18,7 @@ end
 PhysObj:topColCheck() and PhysObj:bottomColCheck() have the same comparison sign, and changing it breaks physics.
 
 ## Save level format
-The save formatter doesn't support line breaks right now.
+The level file formatter doesn't export beautified files right now.
 
 ## Units
 * The game now accepts dimensions in **pixels per second**. To use the values in the physics guide, multiply them by 16*60.
