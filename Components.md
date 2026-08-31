@@ -13,6 +13,7 @@ myComponent.argList = {
     {"requiredArg", "required|number"},
     {"optionalArg", "string", "default"},
 }
+print(self.argumentName)
 
 function myComponent:initialize(actor, args)
     Component.initialize(self, actor, args)
