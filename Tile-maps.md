@@ -8,9 +8,9 @@
 - **nonPortalable**: `boolean`
 
 ### Interactive Properties
-- **coin**: `boolean`
+- **coin**: `boolean` can be picked and thus erased by the player
 - **breakable**: `boolean` can be broken by a bump
-- **defaultItem**: `string`: entity type to release (e.g. "coin", "mushroom" etc.)
+- **defaultItem**: `string`: entity type to release by default (e.g. "coin", "mushroom" etc.)
 - **holdsItems**: `boolean`: can be bumped to release items
 - **turnsInto**: `number` tile ID to change into when bumped
 - **lava**: `boolean`: kills stuff
