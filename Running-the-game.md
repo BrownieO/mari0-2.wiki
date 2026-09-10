@@ -1,9 +1,9 @@
-## Running a release
+## Running a release (casual play)
 1. Install LÖVE
 2. Download the release
 3. Open the release with LÖVE
 
-## Running the source code
+## Running the source code (contributing)
 1. Install LÖVE
 2. Clone this repo
 3. Create your personal environment file inside the folder by using the example
