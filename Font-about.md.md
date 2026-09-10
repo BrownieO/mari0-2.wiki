@@ -51,11 +51,9 @@ The three fonts were combined into one for this project in this priority:
 2. NES font
 3. New GBA font
 
-And I made the following decisions:
+I also made the following decisions:
 - Uppercase N and M
-- b, d, p and q width and x-height match the other glyphs
-
-TODO: un-squish the glyphs with diacritics once the hardcoded height is fixed
+- Equal b, d, p and q
 
 ## Problems
 ### With sprite fonts
