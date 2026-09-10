@@ -4,8 +4,10 @@
 - Player: NSFPlay 2.5 English
 - Exporter: Famistudio.
 - Bitrate: 192 kbps for music, 128 kbps for sounds
-    - Brotip: Use the "export intro separately" feature to avoid clicks.
 - Pattern length: 16 frames
+
+> [!TIP]
+> Use the "export intro separately" feature with music to avoid clicks.
 
 ## Music
 1. Grass land
