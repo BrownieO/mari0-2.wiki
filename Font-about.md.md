@@ -1,8 +1,8 @@
-Adding UTF-8 support to text boxes enabled the users to type any characters. Rendering them, however, is other of the open questions of this project.
+The adition of UTF-8 support to text boxes enabled the users to type any characters. Rendering them, however, is other of the open questions of this project.
 
 ## Font requirements
 - 8x8 pixel cap size to emulate NES sprite size. Monospace isn't necessary since SMA4.
-- Vertical strokes thicker than 2 pixels due to NTSC TV effects thinning them.
+- Vertical strokes thicker than 2 pixels due to NTSC TV effects that thin them.
 
 ## Official fonts
 Super Mario Bros 3 for the NES has sprites for the full English alphabet.
