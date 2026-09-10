@@ -28,8 +28,7 @@ The level file formatter doesn't export beautified files right now.
 
 ---
 
-# Footguns
-Footguns are like gotchas but more severe.
+# Crashes
 
 ## Cache
 Cache gets cleared while a map loads. Reading nil cache crashes the game (see [#18](https://github.com/BrownieO/mari0-2/issues/18)).
