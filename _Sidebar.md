@@ -6,7 +6,7 @@ Welcome
 * [Reporting issues](./Reporting-issues)
 ---
 Advice for developers
-* [Gotchas](./gotchas.md)
+* [Gotchas and crashes](./gotchas.md)
 * [Developer Features](./Developer-features)
 ---
 What you'll use
