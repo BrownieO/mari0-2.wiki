@@ -10,8 +10,8 @@ Super Mario Bros 3 for the NES has sprites for the full English alphabet.
 ![All the glyphs](https://github.com/BrownieO/mari0-2/blob/master/other/mario%20credits%20font.png)
 
 Super Mario Advance 4 for the GBA supports 4 more European languages and thus has 2 fonts:
-- A completely new font with all of the necessary European diacritics
-- The old font in the form of hardcoded sprites of text blocks with small differences, thicker outlines, variable width, ascenders and descenders.
+- A completely new font with all of the necessary European characters
+- The old font in the form of hardcoded sprites of text blocks with variable width, ascenders, descenders thicker outlines and glyph chabges.
 - Both fonts also have new lowercase glyphs.
 
 ![All the glyphs of the old updated font](https://github.com/BrownieO/mari0-2/blob/master/other/mario%20advance%20font%202.png)
