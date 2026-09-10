@@ -6,18 +6,20 @@ You can load multiple tilesets per level. Also, you can assign a custom ID (look
 ## Layers
 - Each layer is a Lua array of tile lookups
 - In the file, the layers look transposed i.e. rotated 90° clockwise and flipped horizontally.
-- **The offset and movement feature is currently broken**
+
+> [!NOTE]
+> The offset and movement feature is currently broken.
 
 ## Entities
 Entities go on a separate table.
 
 It contains the filename of each actor and their tile coordinates in rational numbers (1-indexed)
 
-**New**: You can customize actor components.
+You can also customize their components.
 
 ## Properties 
 - **backgroundColor**: `list (sRGB 0-255)`
-- **music**: `string` (new!)
+- **music**: `string`
 
 ## Full structure
 ```lua
