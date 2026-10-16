@@ -28,7 +28,7 @@ Finally, the level editor contains a debug window. For now, it only features an 
 You don't need to download the JProf viewer; it is included in the game's lib folder.
 1. Open a terminal
 2. Execute JProf with LÖVE:
-`love <pathToJprofFolder> mari0_2 <pathToJprofFile>`
+`love <pathToJprofFolder> mari0_2 <nameOfJprofFile>`
 3. The JProf viewer will appear. It is divided on a time vs. lag graph below and a time vs. process graph above.
 4. Click and drag below to view the processes taking place on each instant. Shift + drag to view a period average.
 
