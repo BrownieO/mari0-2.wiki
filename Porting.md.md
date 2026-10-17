@@ -4,4 +4,4 @@ You can mostly copy and paste content from Mari0 and then do minimal edits to co
 > To port levels, there's an automatic script [here](https://github.com/BrownieO/mari0-2-utilities/blob/main/tools/update_level.py).
 
 ## Differences
-- In Mari0, `active` enables collisions, portalling and gravity. On this fork, you should use `static` and `updated` (TODO)
+- In Mari0, `active` enables collisions, portalling and gravity. On this fork, you should use `static` and `doesUpdate` (TODO)
