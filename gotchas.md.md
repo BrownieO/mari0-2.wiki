@@ -2,7 +2,7 @@
 
 Gotchas are deliberate design choices that might confuse a developer or user.
 
-> TODO: Document forgetting to parent GUIs and maybe that all tiles of the same ID can get replaced
+> TODO: All tiles of the same ID can get replaced
 
 ## Collisions
 ### Events
