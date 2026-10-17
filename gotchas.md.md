@@ -21,7 +21,7 @@ PhysObj:topColCheck() and PhysObj:bottomColCheck() have the same comparison sign
 The game was changed to use Nestopia's palette so adding sprites is easier.
 This choice was consulted, as it's break from Maurice's Mari0 and Mari0 2.
 
-##Save level format
+## Save level format
 The level file formatter doesn't export beautified files right now.
 
 ## Units
