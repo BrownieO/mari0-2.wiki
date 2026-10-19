@@ -34,7 +34,7 @@ Plus, it calls `PhysObj:resolveCollisions`, which produces the following chain o
 1. `PhysObj:<dir>ColCheck()`: fires all tracers on the specified direction
 2. `tracer:trace()`: calls the next function for each pixel
 3. `world:checkCollision()`: handles portals and can call itself. Ends up calling collision checks for every body.
-4. `PhysObj:checkCollision()`: uses `util:poinInRectangle()`
+4. `PhysObj:checkCollision()`: uses `util:pointInRectangle()`
 5. If true, `PhysObj:<dir>Collision()`: fires events and can receive a response to mute the next function
 6. If false, `PhysObj:<dir>ColResolve()`: get pushed
 
