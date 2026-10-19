@@ -16,8 +16,10 @@ Physics3 not only provides PhysObjs, but also draws them and makes the level, th
 </figure>
 
 ## Role of modules
-- The majority should be self-explanatory
-- Cells don't play a role in physics. They only extend tiles with the visual bump effect.
+- Some classes are the physic bodies
+- Other classes are containers that extend and make other classes update.
+    - Cell: extends tiles with bump effect
+    - Level: extends world. Adds the camera and aesthetic properties and handles the lifetime of entities and tile transformations
 
 ## Tracers
 Entities use tracers to act upon collisions with tiles of arbitrary shapes. Each one runs a formula to check a point in a rectangle every pixel. There are 2 problems:
