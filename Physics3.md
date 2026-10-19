@@ -17,7 +17,7 @@ Physics3 not only provides PhysObjs, but also draws them and makes the level, th
 
 ## Role of modules
 - Some classes are the physic bodies
-- Other classes are containers that extend other classes or fire their update methods:
+- Other classes extend other classes or fire their methods:
     - Cell: extends tiles with bump effect
     - Level: extends world. Adds the camera and aesthetic properties and handles the lifetime of entities and tile transformations
 
