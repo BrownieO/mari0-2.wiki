@@ -14,3 +14,8 @@ Physics3 not only provides PhysObjs, but also draws them and makes the level, th
 </ul>
 </figcaption>
 </figure>
+
+## What does what
+One of the most important functions is `World:update()`. It calls the update functions of everything.
+
+Plus, it calls `PhysObj:resolveCollisions`, which produces the following chain of events:
