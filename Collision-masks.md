@@ -8,6 +8,6 @@ collisionMask = VAR("collisionMasks").ENEMY,
 ```
 
 ## Technical
-Categories are a single bit and masks, a bitmask.
+Categories are a single bit. Masks are bitmasks.
 
-Collisions are allowed by a bitwise AND operation. I.e. the bit should be in the bitmask of the other object and vice versa.
+Collisions are allowed by three bitwise AND operations. I.e. the bits of both objects should be in the bitmask of the other
