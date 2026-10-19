@@ -24,4 +24,4 @@ Plus, it calls `PhysObj:resolveCollisions`, which produces the following chain o
 3. `world:checkCollision()`: handles portals and can call itself. Ends up calling collision checks for every body.
 4. `PhysObj:checkCollision()`: uses `util:poinInRectangle()`
 5. If true, `PhysObj:<dir>Collision()`: fires events and can receive a response to mute the next function
-6. If false, `PhysObj:<dir>ColResolve()` get pushed
+6. If false, `PhysObj:<dir>ColResolve()`: get pushed
