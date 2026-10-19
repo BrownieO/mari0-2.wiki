@@ -15,7 +15,10 @@ Physics3 not only provides PhysObjs, but also draws them and makes the level, th
 </figcaption>
 </figure>
 
-## Main loop
+## Role of modules (WIP)
+- Cells don't play a role in physics. They extend tiles with the visual bump effect.
+
+## Main loop (WIP)
 `World:update()`calls the update functions of everything.
 
 Plus, it calls `PhysObj:resolveCollisions`, which produces the following chain of events:
