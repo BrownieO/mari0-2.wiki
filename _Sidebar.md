@@ -27,12 +27,9 @@ What you'll use
   * [Menus](./Menus)
 * Libraries
   * [Gui3](./Gui3-reference)
-  * Physics3
+  * [Physics3](./Physics3)
     * [Tile properties](./Tile-maps)
     * [Collision masks](./Collision-masks)
----
-How it works
-- [Physics3](./Physics3)
 ---
 Discussion
 - [About the font](./Font-about.md)
