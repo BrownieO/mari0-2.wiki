@@ -8,17 +8,21 @@ Physics3 not only provides PhysObjs, but also draws them and makes the level, th
 <figcaption>
 <p><b>Reference</b></p>
 <ul>
-  <li>Solid: Requires</li>
-  <li>Dashed: Creates instance</li>
-  <li>Dotted: Reads data</li>
+  <li>Solid line: Requires</li>
+  <li>Dashed line: Creates instance</li>
+  <li>Dotted line: Reads data</li>
 </ul>
 </figcaption>
 </figure>
 
-## Role of modules (WIP)
+## Role of modules
+- The majority should be self-explanatory
 - Cells don't play a role in physics. They only extend tiles with the visual bump effect.
 
-## Main loop (WIP)
+## Tracers
+Entities use tracers to act upon collisions with tiles of arbitrary shapes. Each one runs a formula to check a point in a rectangle every pixel. This is O(N²) until quad trees are implemented.
+
+## Main loop
 `World:update()`calls the update functions of everything.
 
 Plus, it calls `PhysObj:resolveCollisions`, which produces the following chain of events:
@@ -31,4 +35,3 @@ Plus, it calls `PhysObj:resolveCollisions`, which produces the following chain o
 
 > TODO
 > - Specify which functions round the coordinates
-> - What's the point of tracing? How can actors only collide with their center with ramps?
