@@ -19,9 +19,9 @@ Physics3 not only provides PhysObjs, but also draws them and makes the level, th
 `World:update()`calls the update functions of everything.
 
 Plus, it calls `PhysObj:resolveCollisions`, which produces the following chain of events:
-1. `PhysObj:<dir>ColCheck()`: Fires all tracers on the specified direction
-2. `tracer:trace()` Calls the next function for each pixel
-3. `world:checkCollision()` Handles portals and can call itself. Ends up calling the next function
-4. `PhysObj:checkCollision()` Uses `util:poinInRectangle()`
-5. If true, `PhysObj:<dir>Collision()`, which fires events and can receive an overriding response
-6. If false, `PhysObj:<dir>ColResolve()`
+1. `PhysObj:<dir>ColCheck()`: fires all tracers on the specified direction
+2. `tracer:trace()`: calls the next function for each pixel
+3. `world:checkCollision()`: handles portals and can call itself. Ends up calling collision checks for every body.
+4. `PhysObj:checkCollision()`: uses `util:poinInRectangle()`
+5. If true, `PhysObj:<dir>Collision()`: fires events and can receive a response to mute the next function
+6. If false, `PhysObj:<dir>ColResolve()` get pushed
