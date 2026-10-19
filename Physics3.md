@@ -24,7 +24,7 @@ Physics3 not only provides PhysObjs, but also draws them and makes the level, th
 ## Tracers
 Entities use tracers to act upon collisions with tiles of arbitrary shapes. Each one runs a formula to check a point in a rectangle every pixel. There are 2 problems:
 1. The performance is O(N²) until quad trees are implemented
-    - Mari0 did only one check per entity, thus no optimization was done
+    - Mari0 did only one check per entity. That didn't warrant optimization
 2. Entities still walk on ramps with their corners instead of their centers
 
 ## Main loop
