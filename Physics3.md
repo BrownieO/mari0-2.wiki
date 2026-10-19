@@ -20,7 +20,9 @@ Physics3 not only provides PhysObjs, but also draws them and makes the level, th
 - Cells don't play a role in physics. They only extend tiles with the visual bump effect.
 
 ## Tracers
-Entities use tracers to act upon collisions with tiles of arbitrary shapes. Each one runs a formula to check a point in a rectangle every pixel. This is O(N²) until quad trees are implemented.
+Entities use tracers to act upon collisions with tiles of arbitrary shapes. Each one runs a formula to check a point in a rectangle every pixel. There are 2 problems:
+1. The performance is O(N²) until quad trees are implemented
+2. Entities still walk on ramps with their corners instead of their centers
 
 ## Main loop
 `World:update()`calls the update functions of everything.
