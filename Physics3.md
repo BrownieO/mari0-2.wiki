@@ -23,5 +23,5 @@ Plus, it calls `PhysObj:resolveCollisions`, which produces the following chain o
 2. `tracer:trace()`
 3. `world:checkCollision()`
 4. `PhysObj:checkCollision()`
-5. If true, `PhysObj:<dir>Collision()`, which is an event fire with a callback.
+5. If true, `PhysObj:<dir>Collision()`, which fires events and receives callbacks
 6. If false, `PhysObj:<dir>ColResolve()`
