@@ -32,11 +32,8 @@ Entities use tracers to act upon collisions with tiles of arbitrary shapes. Each
 
 Plus, it calls `PhysObj:resolveCollisions`, which produces the following chain of events:
 1. `PhysObj:<dir>ColCheck()`: fires all tracers on the specified direction
-2. `tracer:trace()`: calls the next function for each pixel
+2. `tracer:trace()`: calls the next function with rounded coordinates for each pixel
 3. `world:checkCollision()`: handles portals and can call itself. Ends up calling collision checks for every body.
-4. `PhysObj:checkCollision()`: uses `util:pointInRectangle()`
+4. `PhysObj:checkCollision()`: calls `util:pointInRectangle()` with rounded coordinates
 5. If true, `PhysObj:<dir>Collision()`: fires events and can receive a response to mute the next function
 6. If false, `PhysObj:<dir>ColResolve()`: get pushed
-
-> TODO
-> - Specify which functions round the coordinates
