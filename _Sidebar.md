@@ -8,7 +8,7 @@ Welcome
 Advice for developers
 * [Gotchas and crashes](./gotchas.md)
 * [Developer Features](./Developer-features)
-* [Porting from Mari0](Porting.md)
+* [Differences from Mari0](Porting.md)
 ---
 What you'll use
 * [Level Format](./Level-format)
