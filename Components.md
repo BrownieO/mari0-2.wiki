@@ -9,7 +9,7 @@ local myComponent = class("category.myComponent", Component)
 
 -- Define expected arguments with validation
 myComponent.argList = {
-    {"argumentName", "validation|types", defaultValue},
+    {"argumentName", "isRequired|types", defaultValue},
     {"requiredArg", "required|number"},
     {"optionalArg", "string", "default"},
 }
