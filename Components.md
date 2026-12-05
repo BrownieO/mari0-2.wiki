@@ -30,5 +30,13 @@ function myComponent:someEvent(...)
     -- Called on event
 end
 
+function myComponent:draw()
+    -- Draws
+end
+
+function myComponent:postUpdate(dt)
+    -- Duh
+end
+
 return myComponent
 ```
