@@ -20,6 +20,6 @@ end
 actorEvent is an object that serves to coordinate components.
 ### Methods
 - **actorEvent:bind("after", func)**: executes a function after all components execute
-- **actorEvent:setValue(name, value, priority)** bids for an actor property change with a priority
+- **actorEvent:setValue(name, value, priority)**: bids for an actor property change with a priority value. The highest bidder wins.
 - **actorEvent.returns** `boolean`
 - **actorEvent.actor**
