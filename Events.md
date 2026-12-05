@@ -15,3 +15,11 @@ function myComponent:eventName(dt, actorEvent, param1, param2)
     -- Handle the event
 end
 ```
+
+## actorEvent
+actorEvent is an object that serves to coordinate components.
+### Methods
+- **actorEvent:bind("after", func)**: executes a function after all components execute
+- **actorEvent:setValue(name, value, priority)** bids for an actor property change with a priority
+- **actorEvent.returns** `boolean`
+- **actorEvent.actor**
