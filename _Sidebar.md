@@ -12,8 +12,8 @@ Advice for developers
 ---
 What you'll use
 * [Level Format](./Level-format)
-* [Events](./Events)
 * [Actors](./Actors)
+* [Events](./Events)
 * [Components](./Components)
   * Movement
     * [truffleShuffle](./truffleShuffle.md)
