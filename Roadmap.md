@@ -49,10 +49,8 @@ The game is currently at the prototype phase. Some systems need to be created be
 - [x] ~~Frog physics~~ Balloon Mario placeholder
 
 ### Content
-- [ ] Enemies
-    - [ ] Grabbing stuff
-    - [ ] Plucking stuff
-- [ ] Entities
+- [x] Grabbing stuff
+- [ ] Plucking stuff
 - [ ] World map
 - [ ] Autoscroll
     - [ ] Rails
