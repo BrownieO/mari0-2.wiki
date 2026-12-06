@@ -1,4 +1,3 @@
-# To-dos
 The game is currently at the prototype phase. Some systems need to be created before adding content.
 
 ## Vision
