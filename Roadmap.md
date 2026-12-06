@@ -43,6 +43,8 @@ The game is currently at the prototype phase. Some systems need to be created be
     - [x] Actor transparency
 - [x] Zero G actors
 - [x] Static actors
+- [x] Inactive actors
+- [x] Collision masks
 - [ ] Layers
 - [ ] ~~Fix camera~~(?)
     - [x] Vertical tracking
