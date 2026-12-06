@@ -1,7 +1,7 @@
 \
 Welcome
 * [Home](./)
-* <Roadmap>
+* [Roadmap](Roadmap)
 * [Running the game](./Running-the-game)
 * [Reporting issues](./Reporting-issues)
 ---
