@@ -1,7 +1,7 @@
 \
 Welcome
 * [Home](./)
-* [Todos](./todos.md)
+* [Roadmap](./todos.md)
 * [Running the game](./Running-the-game)
 * [Reporting issues](./Reporting-issues)
 ---
