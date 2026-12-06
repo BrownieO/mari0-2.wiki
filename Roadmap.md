@@ -28,7 +28,7 @@ The game is currently at the prototype phase. Some systems need to be created be
 ### Content
 - [x] Text input GUI
 - [x] Entities
-- [ ] ~~Select GUI (wut)~~
+- [ ] ~~Select GUI~~ (?)
 
 ## Game related stuff
 ### Core
@@ -46,7 +46,7 @@ The game is currently at the prototype phase. Some systems need to be created be
 - [x] Inactive actors
 - [x] Collision masks
 - [ ] Layers
-- [ ] ~~Fix camera~~(?)
+- [ ] ~~Fix camera~~ (?)
     - [x] Vertical tracking
 - [x] ~~Frog physics~~ Balloon Mario placeholder
 
