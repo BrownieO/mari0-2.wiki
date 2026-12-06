@@ -62,4 +62,5 @@ The game is currently at the prototype phase. Some systems need to be created be
 - [x] Backgrounds
 - [ ] Cutscenes
 - [ ] Particles
+- [ ] Color grading
 - [ ] Power-up animations
